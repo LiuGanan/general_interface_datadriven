@@ -1,0 +1,116 @@
+{
+  "core_conclusion": "The calibrated increase in lateral interface opening remains visible when the vertical endpoint span is normalized for panel-to-panel comparison.",
+  "archetype": "three-panel display-normalized comparison with disclosed endpoint alignment",
+  "backend": "python",
+  "visual_style": {
+    "font_family": "serif",
+    "font_fallbacks": [
+      "Times New Roman",
+      "Times",
+      "Liberation Serif",
+      "DejaVu Serif",
+      "serif"
+    ],
+    "mathtext_fontset": "custom Times New Roman",
+    "font_sizes_pt": {
+      "base": 24.0,
+      "title": 24.0,
+      "legend": 24.0,
+      "panel_label": 24.0
+    },
+    "interphase": {
+      "color": "#d62728",
+      "line_width_pt": 1.8,
+      "marker": "square",
+      "marker_size_pt": 2.8,
+      "mark_every": 3,
+      "alpha": 0.82
+    },
+    "interface": {
+      "color": "#1f77b4",
+      "line_width_pt": 1.25,
+      "marker": "circle",
+      "marker_size_pt": 3.0,
+      "mark_every": 3,
+      "alpha": 0.9
+    },
+    "grid": {
+      "enabled": false
+    },
+    "figure_size_inch": [
+      16.09,
+      7.08
+    ],
+    "margins_and_spacing": {
+      "left": 0.047,
+      "right": 0.992,
+      "bottom": 0.117,
+      "top": 0.908,
+      "wspace": 0.295
+    },
+    "panel_labels": [
+      "(a)",
+      "(b)",
+      "(c)"
+    ],
+    "panel_label_coordinate_system": "figure",
+    "panel_label_shared_y": 0.9786592736637412,
+    "panel_label_shared_left_offset": 0.026323119777158777,
+    "legend_coordinate_system": "axes",
+    "legend_center_axes": [
+      0.68,
+      0.53
+    ],
+    "legend_positions_locked_across_panels": true,
+    "legend_boxes_inside_axes": true
+  },
+  "panel_title_fields": [
+    "alpha",
+    "Kt/Kn"
+  ],
+  "raw_result_files_modified": false,
+  "specified_12pt_figure_source_data": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_times_new_roman_12pt\\reverse_gradient_opening_endpoint_aligned_times_new_roman_12pt_source_data.csv",
+  "specified_12pt_transform_manifest": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_times_new_roman_12pt\\reverse_gradient_opening_endpoint_aligned_times_new_roman_12pt_transform_manifest.csv",
+  "curve_coordinates_identical_to_specified_12pt_figure": true,
+  "endpoint_transform_identical_to_specified_12pt_figure": true,
+  "raw_figure": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_selected_raw\\reverse_gradient_opening_calibrated_raw.png",
+  "raw_source_data": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_selected_raw\\reverse_gradient_opening_calibrated_raw_source_data.csv",
+  "raw_opening_metrics": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_selected_raw\\reverse_gradient_opening_calibrated_raw_opening_metrics.csv",
+  "display_transform": {
+    "x": "x_display = x_raw",
+    "y": "y_display = y_scale * y_raw + y_offset",
+    "grouping": [
+      "alpha",
+      "Method"
+    ],
+    "side_scope": "the same affine mapping is applied to Left and Right",
+    "endpoint_definition": "minimum and maximum Initial_Y station on each side; targets are the unchanged Abaqus side averages",
+    "quantitative_use": "none; use raw-coordinate files and metrics"
+  },
+  "maximum_absolute_y_display_shift": 0.40865786480624333,
+  "raw_coordinate_opening_factors": {
+    "0.5": {
+      "mean_jump_norm_factor": 1.4684066412001804,
+      "mean_normal_gap_factor": 1.356442575118231,
+      "calibrated_case": "revopen_a05_k82_n96_r3"
+    },
+    "0.8": {
+      "mean_jump_norm_factor": 2.0413555684459173,
+      "mean_normal_gap_factor": 2.0327801106048526,
+      "calibrated_case": "revopen_a08_k79_n51_r6"
+    }
+  },
+  "source_data": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact_source_data.csv",
+  "transform_manifest": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact_transform_manifest.csv",
+  "qa": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact_qa.json",
+  "captions": {
+    "en": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact_caption_en.txt",
+    "zh": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact_caption_zh.txt"
+  },
+  "outputs": [
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact.png",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact.svg",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact.pdf",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_tnr_24pt_compact\\reverse_gradient_endpoint_aligned_tnr_24pt_compact.tiff"
+  ]
+}

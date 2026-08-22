@@ -1,0 +1,50 @@
+{
+  "assembly_node_sets": [
+    " ALL NODES", 
+    "ASSEMBLY_CONSTRAINT-1_REFERENCE_POINT", 
+    "ASSEMBLY_CONSTRAINT-2_REFERENCE_POINT", 
+    "BOTTOM", 
+    "LEFT", 
+    "RIGHT", 
+    "TOP", 
+    "WarnNodeBCInactiveDof"
+  ], 
+  "gradient": "reverse", 
+  "instance": "PART-1-1", 
+  "max_station_match_distance": 0.0, 
+  "odb": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_alpha_identification\\abaqus\\reverse\\job2_ft_reverse.odb", 
+  "reaction_set_candidates": [
+    "_PICKEDSET15", 
+    "RIGHT"
+  ], 
+  "selected_frames": [
+    {
+      "frame_value": 0.25, 
+      "increment_number": 1, 
+      "target": 0.25
+    }, 
+    {
+      "frame_value": 0.5, 
+      "increment_number": 3, 
+      "target": 0.5
+    }, 
+    {
+      "frame_value": 0.75, 
+      "increment_number": 11, 
+      "target": 0.75
+    }, 
+    {
+      "frame_value": 1.0, 
+      "increment_number": 22, 
+      "target": 1.0
+    }
+  ], 
+  "station_count": 160, 
+  "step": "Step-1", 
+  "targets": [
+    0.25, 
+    0.5, 
+    0.75, 
+    1.0
+  ]
+}

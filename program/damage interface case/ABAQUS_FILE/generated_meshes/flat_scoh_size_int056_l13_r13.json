@@ -1,0 +1,19 @@
+{
+  "mesh_name": "flat_scoh_size_int056_l13_r13",
+  "filename": "generated_meshes/flat_scoh_size_int056_l13_r13",
+  "inp_path": "ABAQUS_FILE/generated_meshes/flat_scoh_size_int056_l13_r13.inp",
+  "reference": "Scoh",
+  "x_min": -0.200000003,
+  "x_max": 0.200000003,
+  "y_min": -0.100000001,
+  "y_max": 0.100000001,
+  "reference_nodes": 1596,
+  "reference_elements": 1512,
+  "n_nodes": 1596,
+  "n_elements": 1512,
+  "n_interface_elements": 56,
+  "n_bulk_left_elements": 728,
+  "n_bulk_right_elements": 728,
+  "nx_left": 13,
+  "nx_right": 13
+}

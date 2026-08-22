@@ -1,0 +1,5 @@
+{
+  "mesh_summary": "result_compare\\experiments\\mesh_efficiency_sweep\\generated_mesh_summary.csv",
+  "python_summary": "result_compare\\experiments\\mesh_efficiency_sweep\\python_mesh_efficiency_summary.csv",
+  "abaqus_template": "result_compare\\experiments\\mesh_efficiency_sweep\\abaqus_efficiency_template.csv"
+}

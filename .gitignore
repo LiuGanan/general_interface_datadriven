@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# MATLAB
+*.asv
+slprj/
+
+# Abaqus solver products (the text input/source files remain tracked)
+*.odb
+*.lck
+*.msg
+*.dat
+*.com
+*.prt
+*.sim
+*.sta
+*.log
+
+# Generated run products
+outputs/
+results/
+result_compare/
+query_clouds/
+
+# Material databases are generated locally and are intentionally not stored in Git.
+*.npz
+*.npy
+*.h5
+*.hdf5
+*.mat
+program/*/data/full/
+program/*/data/generated/
+program/*/data/smoke/
+
+# Editors / operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

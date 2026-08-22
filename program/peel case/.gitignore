@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+data/**/*.npz
+result_compare/
+postprocess/*.png
+postprocess/*.pdf
+postprocess/*.svg

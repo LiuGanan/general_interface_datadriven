@@ -1,0 +1,75 @@
+{
+  "package": "damage interface case",
+  "manuscript_scope": ["Section 4.2", "Section 4.3"],
+  "runtime_entrypoints": {
+    "case_runner": "run_damage_case.py",
+    "dataset_generator": "generate_datasets.py",
+    "package_audit": "audit_package.py",
+    "materialization_plot": "tools/materialize_and_plot_datasets.py"
+  },
+  "core_freeze": {
+    "source_family": "MEDD_interface/26-5-18-python-KDtree",
+    "files": [
+      "KDdd/__init__.py",
+      "KDdd/config.py",
+      "KDdd/mesh.py",
+      "KDdd/fe.py",
+      "KDdd/projectors.py",
+      "KDdd/solver.py"
+    ],
+    "membrane_contract": "6561 rows for the manuscript 80-by-80 interval config; no appended identity row"
+  },
+  "public_case_configs": [
+    "flat_general",
+    "flat_cohesive_only",
+    "s_general",
+    "s_cohesive_only",
+    "alpha_02_general",
+    "alpha_02_cohesive_only",
+    "alpha_05_general",
+    "alpha_05_cohesive_only",
+    "alpha_08_general",
+    "alpha_08_cohesive_only"
+  ],
+  "dataset_policy": {
+    "files_bundled": false,
+    "cohesive_source": "generated",
+    "forbidden_extensions": [".npz", ".npy", ".txt database", ".dat", ".odb"],
+    "expected_counts": "expected/dataset_counts.json"
+  },
+  "section_4_2": {
+    "strict_query": "benchmarks/run_kdtree_strict_query_benchmark.py",
+    "database_convergence": {
+      "runner": "benchmarks/run_database_convergence_benchmark.py",
+      "bulk_points_per_axis": [21, 31, 41],
+      "cohesive_active_slice_points": [21, 41, 81]
+    },
+    "mesh_efficiency": {
+      "interface_elements": [20, 40, 60],
+      "total_elements": [260, 1000, 2220],
+      "kddd_runner": "benchmarks/run_mesh_efficiency_sweep.py",
+      "matlab_runner": "benchmarks/run_matlab_pure_bruteforce_efficiency.py",
+      "abaqus_runner": "benchmarks/run_abaqus_cyclic_efficiency.py",
+      "mandatory_warning": "KDDD, MATLAB and Abaqus are different physical parameter sets. MATLAB reached 99 capped iterations without convergence. Figure 6 is engineering timing context only."
+    }
+  },
+  "reference_vs_reproduction": {
+    "plotted_source_data": "benchmarks/reference",
+    "executable_runners": "benchmarks/*.py",
+    "new_output_directory": "outputs (created at runtime; not bundled)"
+  },
+  "excluded": [
+    "peel cases and utilities",
+    "exploratory convergence cases",
+    "unreferenced helper modules",
+    "material databases and materialized NPZ slices",
+    "Abaqus binary/result files",
+    "MATLAB logs",
+    "Python caches and generated outputs"
+  ],
+  "external_dependencies": {
+    "python": "requirements.txt",
+    "optional_matlab": "R2024b used for archived timing",
+    "optional_abaqus": "Abaqus 2023 used for archived timing"
+  }
+}

@@ -1,0 +1,4 @@
+mesh_name,filename,inp_path,n_nodes,n_elements,n_interface_elements,n_bulk_left_elements,n_bulk_right_elements,nx_left,nx_right
+skeleton_int020_l04_r08,generated_meshes/skeleton_int020_l04_r08,D:\HNU2025-2027\datadriven\Data_Driven_mainfold_matlab\MEDD_interface\26-5-18-python-KDtree\ABAQUS_FILE\generated_meshes\skeleton_int020_l04_r08.inp,294,260,20,80,160,4,8
+skeleton_int040_l08_r16,generated_meshes/skeleton_int040_l08_r16,D:\HNU2025-2027\datadriven\Data_Driven_mainfold_matlab\MEDD_interface\26-5-18-python-KDtree\ABAQUS_FILE\generated_meshes\skeleton_int040_l08_r16.inp,1066,1000,40,320,640,8,16
+skeleton_int060_l12_r24,generated_meshes/skeleton_int060_l12_r24,D:\HNU2025-2027\datadriven\Data_Driven_mainfold_matlab\MEDD_interface\26-5-18-python-KDtree\ABAQUS_FILE\generated_meshes\skeleton_int060_l12_r24.inp,2318,2220,60,720,1440,12,24

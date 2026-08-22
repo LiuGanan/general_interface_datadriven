@@ -1,0 +1,1291 @@
+{
+  "generated_on": "2026-08-22",
+  "scope": "Copied-source provenance plus destination hashes for the reviewer-facing damage-interface package.",
+  "source_roots": {
+    "legacy_solver_and_archived_outputs": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree",
+    "current_final_figures_and_metrics": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree",
+    "shared_matlab_dependencies": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface"
+  },
+  "portable_policy": {
+    "runtime_paths": "relative/package-local",
+    "cohesive_database": "generated; no large TXT or material database file bundled",
+    "reference_absolute_paths": "provenance evidence only; not runtime dependencies"
+  },
+  "files": [
+    {
+      "destination": "ABAQUS_FILE/Scoh.inp",
+      "destination_sha256": "48a24a782e663b2cf89eabd1483e5170682d6bec74fabc7eb84ab6c6664f9efe",
+      "source_description": "Authoritative S-interface mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\Scoh.inp",
+      "source_sha256": "48a24a782e663b2cf89eabd1483e5170682d6bec74fabc7eb84ab6c6664f9efe",
+      "portable_modifications": []
+    },
+    {
+      "destination": "ABAQUS_FILE/generated_meshes/flat_scoh_size_int056_l13_r13.inp",
+      "destination_sha256": "aa753d1eb4cd5dc3601165fbdedeae9df5ba1b93f9ec6464993b2f27ae611013",
+      "source_description": "Flat-interface mesh artifact",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\flat_scoh_size_int056_l13_r13.inp",
+      "source_sha256": "aa753d1eb4cd5dc3601165fbdedeae9df5ba1b93f9ec6464993b2f27ae611013",
+      "portable_modifications": []
+    },
+    {
+      "destination": "ABAQUS_FILE/generated_meshes/flat_scoh_size_int056_l13_r13.json",
+      "destination_sha256": "a79034e2f9311f48ab3a1a617c575dea821e9c0944007d7d19429874a99a8d0d",
+      "source_description": "Flat-interface mesh artifact",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\flat_scoh_size_int056_l13_r13.json",
+      "source_sha256": "1c2c80a223e10737d9e6286fdcf93fcb06b2c98b4a0d78407e4d81d25cbae634",
+      "portable_modifications": [
+        "inp_path changed to the package-relative ABAQUS_FILE/generated_meshes location"
+      ]
+    },
+    {
+      "destination": "KDdd/__init__.py",
+      "destination_sha256": "0842108b39a4ecfe1b5d552d915b9677ff74dd7896235c3ff016c5fe85fe8f09",
+      "source_description": "Frozen legacy 26-5-18 KDDD module",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\KDdd\\__init__.py",
+      "source_sha256": "0842108b39a4ecfe1b5d552d915b9677ff74dd7896235c3ff016c5fe85fe8f09",
+      "portable_modifications": []
+    },
+    {
+      "destination": "KDdd/config.py",
+      "destination_sha256": "5a2886be1ddc0df86482f441969657afa23b98ba2460837a3574d5ea6b3a9241",
+      "source_description": "Frozen legacy 26-5-18 KDDD module",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\KDdd\\config.py",
+      "source_sha256": "5a2886be1ddc0df86482f441969657afa23b98ba2460837a3574d5ea6b3a9241",
+      "portable_modifications": []
+    },
+    {
+      "destination": "KDdd/fe.py",
+      "destination_sha256": "d87419a914bb06a80f9dc323f7e5d0004b1634b5c1f5575318948d7d29500792",
+      "source_description": "Frozen legacy 26-5-18 KDDD module",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\KDdd\\fe.py",
+      "source_sha256": "d87419a914bb06a80f9dc323f7e5d0004b1634b5c1f5575318948d7d29500792",
+      "portable_modifications": []
+    },
+    {
+      "destination": "KDdd/mesh.py",
+      "destination_sha256": "d8e9de94727a31b0e2020727d32ccb8a68cfd7f2777af19e5966e4826881f562",
+      "source_description": "Frozen legacy 26-5-18 KDDD module",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\KDdd\\mesh.py",
+      "source_sha256": "d8e9de94727a31b0e2020727d32ccb8a68cfd7f2777af19e5966e4826881f562",
+      "portable_modifications": []
+    },
+    {
+      "destination": "KDdd/projectors.py",
+      "destination_sha256": "c11695f75eca9902f98060d944ec43da9f416ad230ae8a8570eb90b851951b04",
+      "source_description": "Frozen legacy 26-5-18 KDDD module",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\KDdd\\projectors.py",
+      "source_sha256": "c11695f75eca9902f98060d944ec43da9f416ad230ae8a8570eb90b851951b04",
+      "portable_modifications": []
+    },
+    {
+      "destination": "KDdd/solver.py",
+      "destination_sha256": "04153a753e920cca8575a651a6e03cbab8d6b7bfb74b9990f6a599765d33fbe7",
+      "source_description": "Frozen legacy 26-5-18 KDDD module",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\KDdd\\solver.py",
+      "source_sha256": "04153a753e920cca8575a651a6e03cbab8d6b7bfb74b9990f6a599765d33fbe7",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/build_submit_zero_thickness.py",
+      "destination_sha256": "64b39c5249c4079e402efd7905c41bda164f2ad4e54214b465390fa7f84ed48d",
+      "source_description": "Abaqus input builder",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\build_submit_zero_thickness.py",
+      "source_sha256": "64b39c5249c4079e402efd7905c41bda164f2ad4e54214b465390fa7f84ed48d",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/inputs/solver_inputs/skeleton_int020_l04_r08_abaqus_cyclic_damage_coh.inp",
+      "destination_sha256": "e32b0b011a898313ec58514ff29fe775b41f1f98c063b60365ba1075f4f05882",
+      "source_description": "Archived Abaqus text input",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\zero_thickness_mesh_efficiency_true\\skeleton_int020_l04_r08_abaqus_cyclic_damage_coh.inp",
+      "source_sha256": "e32b0b011a898313ec58514ff29fe775b41f1f98c063b60365ba1075f4f05882",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/inputs/solver_inputs/skeleton_int040_l08_r16_abaqus_cyclic_damage_coh.inp",
+      "destination_sha256": "414e41e40db8a37dd45ae02ee1a87f43885a392dc2cfc10f2671f830d774a126",
+      "source_description": "Archived Abaqus text input",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\zero_thickness_mesh_efficiency_true\\skeleton_int040_l08_r16_abaqus_cyclic_damage_coh.inp",
+      "source_sha256": "414e41e40db8a37dd45ae02ee1a87f43885a392dc2cfc10f2671f830d774a126",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/inputs/solver_inputs/skeleton_int060_l12_r24_abaqus_cyclic_damage_coh.inp",
+      "destination_sha256": "fa86217a67f21063e86769945183de83d0a6eaa5b593c5e236e2b1d8391b695c",
+      "source_description": "Archived Abaqus text input",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\zero_thickness_mesh_efficiency_true\\skeleton_int060_l12_r24_abaqus_cyclic_damage_coh.inp",
+      "source_sha256": "fa86217a67f21063e86769945183de83d0a6eaa5b593c5e236e2b1d8391b695c",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/inputs/source_meshes/skeleton_int020_l04_r08.inp",
+      "destination_sha256": "4814bf17cf3b2dbd5b44671c9b9dcf04eed8a1470e4a15a07fa7fc19ad33833e",
+      "source_description": "Abaqus builder source mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\skeleton_int020_l04_r08.inp",
+      "source_sha256": "4814bf17cf3b2dbd5b44671c9b9dcf04eed8a1470e4a15a07fa7fc19ad33833e",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/inputs/source_meshes/skeleton_int040_l08_r16.inp",
+      "destination_sha256": "1230d94c3d3810c97973b0759825441fdcc63ecd92c0e06f1d4d6b2a4253d2b6",
+      "source_description": "Abaqus builder source mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\skeleton_int040_l08_r16.inp",
+      "source_sha256": "1230d94c3d3810c97973b0759825441fdcc63ecd92c0e06f1d4d6b2a4253d2b6",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/abaqus/inputs/source_meshes/skeleton_int060_l12_r24.inp",
+      "destination_sha256": "87e4fa8e7fced621f3bed2d2d47eb457a880a00a3346f46e8f60f9db8730a3e0",
+      "source_description": "Abaqus builder source mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\skeleton_int060_l12_r24.inp",
+      "source_sha256": "87e4fa8e7fced621f3bed2d2d47eb457a880a00a3346f46e8f60f9db8730a3e0",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/analytic_reference.json",
+      "destination_sha256": "a68f6af7fbaa32a3525301004cc453dd2eabed47671272f57043b2ea1fb544aa",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\resolved_config.json",
+      "source_sha256": "86e79b01ef0d2d1e401bc663d9c904ccc11032fddc3167c66f9ff4385b7ba925",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/bulk_n21.json",
+      "destination_sha256": "94193a8fc3c1f1e6be0da5c56da3193a69695891ff05aa7a6dbbb7f57673615c",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\resolved_config.json",
+      "source_sha256": "d693232b4b9a42089512e867a707d774320171dac736f1b6ab5a8f6773c96e02",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/bulk_n31.json",
+      "destination_sha256": "ace4c4706f28e6cad3d125b693ec91d758029e43ee0ccb0f059a4e0846f97298",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\resolved_config.json",
+      "source_sha256": "4599c2089e2e4c38c38fd62db20288f337ac4418916e1de470e4c5221f7bc1a2",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/bulk_n41.json",
+      "destination_sha256": "6040770adda8feec20501650426cb372706aecbd3271cf79cc80a67aac299c50",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\resolved_config.json",
+      "source_sha256": "063b841b69863c2aecc7cf1167a3d5262f89a5f1bf05434e2834faa9b704217c",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/cohesive_ndelta21.json",
+      "destination_sha256": "8e67e80bc951b256cd49adc4f8c4a744e626b021ba170e83a2e5f32c1ea4f1dc",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\resolved_config.json",
+      "source_sha256": "2d1e5594a6b3bfddfb71b99de245edc077af55a073a1c57fa274bfbc5f08fa5d",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/cohesive_ndelta41.json",
+      "destination_sha256": "f0d0ced8f792d9ee72b7e267a1564a9995497c95446ff9be0cf68749a9f3c86d",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\resolved_config.json",
+      "source_sha256": "30355899923065fbb54a5ff160864ad3aff666bce915da52d16eaaa26b6c22f5",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/database_convergence/cohesive_ndelta81.json",
+      "destination_sha256": "bbdd7f13adb96eed980f5c8a38d9ad49bf688c1fadbab49b49504c0b27380a98",
+      "source_description": "Executable formal database-convergence config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\resolved_config.json",
+      "source_sha256": "d1afd30594fec2dc66307e95a212352725703bcce730c0c9a93f7131ef5fbe54",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/mesh_efficiency/abaqus_config.json",
+      "destination_sha256": "e91aed4e0c193978ad9170dbcae953df1e36dc30f9e32f235e4b32b859cf56db",
+      "source_description": "Abaqus timing material/BC config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\pure_dd_config.json",
+      "source_sha256": "632a4552de848e9837237851508a2c8edddc49e868d7d873eec7d5372daa5e96",
+      "portable_modifications": [
+        "source_root changed to '../../..'"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/mesh_efficiency/skeleton_int020_l04_r08_kddd.json",
+      "destination_sha256": "2bcb04d59ee75f0908099ffb323d08d88d5194875cf233825195bd86757620a6",
+      "source_description": "Executable archived KDDD mesh-efficiency config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\skeleton_int020_l04_r08_damage_coh\\resolved_config.json",
+      "source_sha256": "be9dcc8294b893cfd38c74a3924cbdf0d4b0f8a03b332ca1fdb3b511f2724e60",
+      "portable_modifications": [
+        "source_root changed to '../../..'",
+        "filename changed to package-local benchmark mesh",
+        "cohesive source changed from stale TXT path to generated"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/mesh_efficiency/skeleton_int040_l08_r16_kddd.json",
+      "destination_sha256": "b6de5346396cc8a7286be286593b3f08c6975275e7b303a3dadf0c840a01d7d3",
+      "source_description": "Executable archived KDDD mesh-efficiency config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\skeleton_int040_l08_r16_damage_coh\\resolved_config.json",
+      "source_sha256": "7f97289f35a5b172457ddbdf944e3237d1d923fd9576759efc52d1aa69e11dde",
+      "portable_modifications": [
+        "source_root changed to '../../..'",
+        "filename changed to package-local benchmark mesh",
+        "cohesive source changed from stale TXT path to generated"
+      ]
+    },
+    {
+      "destination": "benchmarks/configs/mesh_efficiency/skeleton_int060_l12_r24_kddd.json",
+      "destination_sha256": "08d20c7b37274fe54b423085b5ccc418b98646f45054ad88cc12f3ce43af60ad",
+      "source_description": "Executable archived KDDD mesh-efficiency config",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\skeleton_int060_l12_r24_damage_coh\\resolved_config.json",
+      "source_sha256": "fa0b774f4654580329f89677a9b95691c3ec78cfe6205e7be5c07b963e566c67",
+      "portable_modifications": [
+        "source_root changed to '../../..'",
+        "filename changed to package-local benchmark mesh",
+        "cohesive source changed from stale TXT path to generated"
+      ]
+    },
+    {
+      "destination": "benchmarks/generate_interface_skeleton_meshes.py",
+      "destination_sha256": "a3cde676b918152236b416069be21e9661829e9cdfa5b1a0b023416ce07689d8",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\tools_common\\generate_interface_skeleton_meshes.py",
+      "source_sha256": "a3cde676b918152236b416069be21e9661829e9cdfa5b1a0b023416ce07689d8",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/generate_tast_shear_mesh.py",
+      "destination_sha256": "4831f8ce61abed164867955c61df423a9d55612a566b5b94fed492f5d3445c36",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\tools_common\\generate_tast_shear_mesh.py",
+      "source_sha256": "4831f8ce61abed164867955c61df423a9d55612a566b5b94fed492f5d3445c36",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/matlab/Data_generation_bulk_strong.m",
+      "destination_sha256": "efa79ef1d832593f89453059ec3833f224f4266b5f91c70fa633393f4999e90a",
+      "source_description": "Legacy MATLAB exhaustive timing closure",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\matlab\\Data_generation_bulk_strong.m",
+      "source_sha256": "efa79ef1d832593f89453059ec3833f224f4266b5f91c70fa633393f4999e90a",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/Data_generation_bulk_weak.m",
+      "destination_sha256": "e876d93cabd5f5bae844463ea7b034fee84c7cd89ceee75e8c7442884d7be23c",
+      "source_description": "Legacy MATLAB exhaustive timing closure",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\matlab\\Data_generation_bulk_weak.m",
+      "source_sha256": "e876d93cabd5f5bae844463ea7b034fee84c7cd89ceee75e8c7442884d7be23c",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/Data_generation_int.m",
+      "destination_sha256": "9081423c81036566fba70f2f7a17c4a4fdbe476cae443a72a80d5bb5e3f46512",
+      "source_description": "Legacy MATLAB exhaustive timing closure",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\matlab\\Data_generation_int.m",
+      "source_sha256": "9081423c81036566fba70f2f7a17c4a4fdbe476cae443a72a80d5bb5e3f46512",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/FECore/AssembleMatrix.m",
+      "destination_sha256": "6b943848f3cdda1212722947588a5ddc9bdf61278d3fb64f74ee9b1c6838b0e4",
+      "source_description": "MATLAB FECore dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\FECore\\AssembleMatrix.m",
+      "source_sha256": "6b943848f3cdda1212722947588a5ddc9bdf61278d3fb64f74ee9b1c6838b0e4",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/FECore/FECore.m",
+      "destination_sha256": "c36bcfff70eca71a010e62228f8f1fb86f7274351851a465f9ee75a692963ee4",
+      "source_description": "MATLAB FECore dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\FECore\\FECore.m",
+      "source_sha256": "c36bcfff70eca71a010e62228f8f1fb86f7274351851a465f9ee75a692963ee4",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/FECore/FE_Mat_Vec.m",
+      "destination_sha256": "e48645d8250f05b650d8449c44129aeedd07a0eff8bfa18c292541a09b3c0991",
+      "source_description": "MATLAB FECore dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\FECore\\FE_Mat_Vec.m",
+      "source_sha256": "e48645d8250f05b650d8449c44129aeedd07a0eff8bfa18c292541a09b3c0991",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/FECore/GaussQuadrature.m",
+      "destination_sha256": "c13fe0986bf9945237cfd0a12348852cb764d60731539bf7eefccec378d2a4ac",
+      "source_description": "MATLAB FECore dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\FECore\\GaussQuadrature.m",
+      "source_sha256": "c13fe0986bf9945237cfd0a12348852cb764d60731539bf7eefccec378d2a4ac",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/FECore/ShapeFunctions.m",
+      "destination_sha256": "52a3dd54f866efd5d38272e31c314dd6f5e0b59137fed3fec04e69882dff43d2",
+      "source_description": "MATLAB FECore dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\FECore\\ShapeFunctions.m",
+      "source_sha256": "52a3dd54f866efd5d38272e31c314dd6f5e0b59137fed3fec04e69882dff43d2",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/PreProcessing_abaqus/MeshData_inp.m",
+      "destination_sha256": "22637a16bf734a1f2318b3145bc5a92538c9e864df8e64ed6220e327ddad3aaa",
+      "source_description": "MATLAB Abaqus-input reader dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\PreProcessing_abaqus\\MeshData_inp.m",
+      "source_sha256": "22637a16bf734a1f2318b3145bc5a92538c9e864df8e64ed6220e327ddad3aaa",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/PreProcessing_abaqus/inpReader.m",
+      "destination_sha256": "71f6ac6102a44f17e6b497cf726c23b4381cd83f2943e1d33fce7a686eaa6df9",
+      "source_description": "MATLAB Abaqus-input reader dependency",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\PreProcessing_abaqus\\inpReader.m",
+      "source_sha256": "71f6ac6102a44f17e6b497cf726c23b4381cd83f2943e1d33fce7a686eaa6df9",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/Transient_mechanics_interface.m",
+      "destination_sha256": "542473a9da8b0eb71881981586781560f05f89b6f8aefdd89e8ec3850ed24f46",
+      "source_description": "Legacy MATLAB exhaustive timing closure",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\matlab\\Transient_mechanics_interface.m",
+      "source_sha256": "542473a9da8b0eb71881981586781560f05f89b6f8aefdd89e8ec3850ed24f46",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/meshes/skeleton_int020_l04_r08_matlab.inp",
+      "destination_sha256": "44e0773e8379697e2f04ae3f56824f7f60c3277e2d598fade1dd19663a3fc191",
+      "source_description": "Legacy MATLAB reader mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\matlab_generated_meshes\\skeleton_int020_l04_r08_matlab.inp",
+      "source_sha256": "44e0773e8379697e2f04ae3f56824f7f60c3277e2d598fade1dd19663a3fc191",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/meshes/skeleton_int040_l08_r16_matlab.inp",
+      "destination_sha256": "737dd00ba15f22e53fecf0fa1814bad5066456e81f1b14e14a730304f4ec0760",
+      "source_description": "Legacy MATLAB reader mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\matlab_generated_meshes\\skeleton_int040_l08_r16_matlab.inp",
+      "source_sha256": "737dd00ba15f22e53fecf0fa1814bad5066456e81f1b14e14a730304f4ec0760",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/meshes/skeleton_int060_l12_r24_matlab.inp",
+      "destination_sha256": "f96a3738a252b4c045c3bc69d80994de73846274513466fdcf78aa2ed5e4ca16",
+      "source_description": "Legacy MATLAB reader mesh",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\matlab_generated_meshes\\skeleton_int060_l12_r24_matlab.inp",
+      "source_sha256": "f96a3738a252b4c045c3bc69d80994de73846274513466fdcf78aa2ed5e4ca16",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/matlab/run_transient_mechanics_interface_timing.m",
+      "destination_sha256": "c1775777f22aaf91456ed626b66bab836bc630232fbc3fcbff914addc4434116",
+      "source_description": "Legacy MATLAB exhaustive timing closure",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\matlab\\run_transient_mechanics_interface_timing.m",
+      "source_sha256": "aa2456bf9f3834aaa60ae56f320888c5b2e90322dbf6f218599923689e5205a9",
+      "portable_modifications": [
+        "dependency paths localized"
+      ]
+    },
+    {
+      "destination": "benchmarks/meshes/skeleton_int020_l04_r08.inp",
+      "destination_sha256": "4814bf17cf3b2dbd5b44671c9b9dcf04eed8a1470e4a15a07fa7fc19ad33833e",
+      "source_description": "KDDD mesh-efficiency input",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\skeleton_int020_l04_r08.inp",
+      "source_sha256": "4814bf17cf3b2dbd5b44671c9b9dcf04eed8a1470e4a15a07fa7fc19ad33833e",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/meshes/skeleton_int040_l08_r16.inp",
+      "destination_sha256": "1230d94c3d3810c97973b0759825441fdcc63ecd92c0e06f1d4d6b2a4253d2b6",
+      "source_description": "KDDD mesh-efficiency input",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\skeleton_int040_l08_r16.inp",
+      "source_sha256": "1230d94c3d3810c97973b0759825441fdcc63ecd92c0e06f1d4d6b2a4253d2b6",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/meshes/skeleton_int060_l12_r24.inp",
+      "destination_sha256": "87e4fa8e7fced621f3bed2d2d47eb457a880a00a3346f46e8f60f9db8730a3e0",
+      "source_description": "KDDD mesh-efficiency input",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\ABAQUS_FILE\\generated_meshes\\skeleton_int060_l12_r24.inp",
+      "source_sha256": "87e4fa8e7fced621f3bed2d2d47eb457a880a00a3346f46e8f60f9db8730a3e0",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/plot_computational_efficiency_extensions.py",
+      "destination_sha256": "fa9c369857fb5c7672c57c30d03e8d157522aba7c0dd665ef9d96c21deb154ec",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\plot_computational_efficiency_extensions.py",
+      "source_sha256": "75ee4f4dcf26b6ddaac9507304f9d8b2495c8e2a7f7e5c870b8f2b7b701b8450",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/plot_mesh_efficiency_kddd_matlab_abaqus.py",
+      "destination_sha256": "f6c49bad98e7e36a16f77b7378cc5aab5e708266325add9977ee645d1c47d6c8",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\tools\\plot_mesh_efficiency_kddd_matlab_abaqus.py",
+      "source_sha256": "c63d65933f330fe19e6b580e2ae06e97802a047284b0ea0bcabecca506394c92",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/analytic_reference/convergence.csv",
+      "destination_sha256": "276669bb97c4de49e1b9ffbd3234f601eb6bf36bfdc687331633be01e22c54ba",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\convergence.csv",
+      "source_sha256": "276669bb97c4de49e1b9ffbd3234f601eb6bf36bfdc687331633be01e22c54ba",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/analytic_reference/damage_history.csv",
+      "destination_sha256": "414e745b22d6737b5139a4b2c3a989e55657390bb4bb13715404644cb1c55ce8",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\damage_history.csv",
+      "source_sha256": "414e745b22d6737b5139a4b2c3a989e55657390bb4bb13715404644cb1c55ce8",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/analytic_reference/damage_profile.csv",
+      "destination_sha256": "513b8b142566cb8fe824f5b28bad8ff5ee322052b984703eb431255b437f78b6",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\damage_profile.csv",
+      "source_sha256": "513b8b142566cb8fe824f5b28bad8ff5ee322052b984703eb431255b437f78b6",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/analytic_reference/reaction.csv",
+      "destination_sha256": "aad95c343f7403cf0856e27f1bf436db2b7ac38e77f8919862dd4517f2b31911",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\reaction.csv",
+      "source_sha256": "aad95c343f7403cf0856e27f1bf436db2b7ac38e77f8919862dd4517f2b31911",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/analytic_reference/resolved_config.json",
+      "destination_sha256": "86e79b01ef0d2d1e401bc663d9c904ccc11032fddc3167c66f9ff4385b7ba925",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\resolved_config.json",
+      "source_sha256": "86e79b01ef0d2d1e401bc663d9c904ccc11032fddc3167c66f9ff4385b7ba925",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/analytic_reference/summary.json",
+      "destination_sha256": "6106a5a249607c491ff4f27227a62e4c0a8dc561f63f2d3641d97db66e082097",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\analytic_reference\\summary.json",
+      "source_sha256": "6106a5a249607c491ff4f27227a62e4c0a8dc561f63f2d3641d97db66e082097",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n21/convergence.csv",
+      "destination_sha256": "5afa7acc3e41d10cd87a40d968b306ed3cff0ad28d70c5f920420fb6a45e23d7",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\convergence.csv",
+      "source_sha256": "5afa7acc3e41d10cd87a40d968b306ed3cff0ad28d70c5f920420fb6a45e23d7",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n21/damage_history.csv",
+      "destination_sha256": "3924247ff376a6f97eedbe4160111fb2c5ac1b90436f77c9bee9cdbc0716d747",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\damage_history.csv",
+      "source_sha256": "3924247ff376a6f97eedbe4160111fb2c5ac1b90436f77c9bee9cdbc0716d747",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n21/damage_profile.csv",
+      "destination_sha256": "d97c1ed5aa757c72ff6d4fc33e4da93ad04f9e972cb20141284f3163f29efe13",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\damage_profile.csv",
+      "source_sha256": "d97c1ed5aa757c72ff6d4fc33e4da93ad04f9e972cb20141284f3163f29efe13",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n21/reaction.csv",
+      "destination_sha256": "ed977074cf9765203116add38538e397c42b2313dd5bfd929d63bf725bbc37ae",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\reaction.csv",
+      "source_sha256": "ed977074cf9765203116add38538e397c42b2313dd5bfd929d63bf725bbc37ae",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n21/resolved_config.json",
+      "destination_sha256": "d693232b4b9a42089512e867a707d774320171dac736f1b6ab5a8f6773c96e02",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\resolved_config.json",
+      "source_sha256": "d693232b4b9a42089512e867a707d774320171dac736f1b6ab5a8f6773c96e02",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n21/summary.json",
+      "destination_sha256": "b514b867fe3019090679bf4b194f7a3ce7eee3bfa848300b254805ca599aee04",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n21\\summary.json",
+      "source_sha256": "b514b867fe3019090679bf4b194f7a3ce7eee3bfa848300b254805ca599aee04",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n31/convergence.csv",
+      "destination_sha256": "5afa7acc3e41d10cd87a40d968b306ed3cff0ad28d70c5f920420fb6a45e23d7",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\convergence.csv",
+      "source_sha256": "5afa7acc3e41d10cd87a40d968b306ed3cff0ad28d70c5f920420fb6a45e23d7",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n31/damage_history.csv",
+      "destination_sha256": "3924247ff376a6f97eedbe4160111fb2c5ac1b90436f77c9bee9cdbc0716d747",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\damage_history.csv",
+      "source_sha256": "3924247ff376a6f97eedbe4160111fb2c5ac1b90436f77c9bee9cdbc0716d747",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n31/damage_profile.csv",
+      "destination_sha256": "d97c1ed5aa757c72ff6d4fc33e4da93ad04f9e972cb20141284f3163f29efe13",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\damage_profile.csv",
+      "source_sha256": "d97c1ed5aa757c72ff6d4fc33e4da93ad04f9e972cb20141284f3163f29efe13",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n31/reaction.csv",
+      "destination_sha256": "ed977074cf9765203116add38538e397c42b2313dd5bfd929d63bf725bbc37ae",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\reaction.csv",
+      "source_sha256": "ed977074cf9765203116add38538e397c42b2313dd5bfd929d63bf725bbc37ae",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n31/resolved_config.json",
+      "destination_sha256": "4599c2089e2e4c38c38fd62db20288f337ac4418916e1de470e4c5221f7bc1a2",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\resolved_config.json",
+      "source_sha256": "4599c2089e2e4c38c38fd62db20288f337ac4418916e1de470e4c5221f7bc1a2",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n31/summary.json",
+      "destination_sha256": "5bb5ed0f082f04137ca23063a49bad6b214563d0aae6acaafa00b8e8d1f34162",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n31\\summary.json",
+      "source_sha256": "5bb5ed0f082f04137ca23063a49bad6b214563d0aae6acaafa00b8e8d1f34162",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n41/convergence.csv",
+      "destination_sha256": "5afa7acc3e41d10cd87a40d968b306ed3cff0ad28d70c5f920420fb6a45e23d7",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\convergence.csv",
+      "source_sha256": "5afa7acc3e41d10cd87a40d968b306ed3cff0ad28d70c5f920420fb6a45e23d7",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n41/damage_history.csv",
+      "destination_sha256": "3924247ff376a6f97eedbe4160111fb2c5ac1b90436f77c9bee9cdbc0716d747",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\damage_history.csv",
+      "source_sha256": "3924247ff376a6f97eedbe4160111fb2c5ac1b90436f77c9bee9cdbc0716d747",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n41/damage_profile.csv",
+      "destination_sha256": "d97c1ed5aa757c72ff6d4fc33e4da93ad04f9e972cb20141284f3163f29efe13",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\damage_profile.csv",
+      "source_sha256": "d97c1ed5aa757c72ff6d4fc33e4da93ad04f9e972cb20141284f3163f29efe13",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n41/reaction.csv",
+      "destination_sha256": "ed977074cf9765203116add38538e397c42b2313dd5bfd929d63bf725bbc37ae",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\reaction.csv",
+      "source_sha256": "ed977074cf9765203116add38538e397c42b2313dd5bfd929d63bf725bbc37ae",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n41/resolved_config.json",
+      "destination_sha256": "063b841b69863c2aecc7cf1167a3d5262f89a5f1bf05434e2834faa9b704217c",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\resolved_config.json",
+      "source_sha256": "063b841b69863c2aecc7cf1167a3d5262f89a5f1bf05434e2834faa9b704217c",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/bulk_n41/summary.json",
+      "destination_sha256": "eb60b5770c035a2f58ed368608763eb0582159be77aaa832b9af781262f64157",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\bulk_n41\\summary.json",
+      "source_sha256": "eb60b5770c035a2f58ed368608763eb0582159be77aaa832b9af781262f64157",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta21/convergence.csv",
+      "destination_sha256": "f8920dd3c291e6ec7ecd1879338866ea53d4e35381c646173e7a410d485d4e61",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\convergence.csv",
+      "source_sha256": "f8920dd3c291e6ec7ecd1879338866ea53d4e35381c646173e7a410d485d4e61",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta21/damage_history.csv",
+      "destination_sha256": "4bd0b15861097a7cfbfd1616b7453bfa429a83e295ff818a4919f24f230f21bc",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\damage_history.csv",
+      "source_sha256": "4bd0b15861097a7cfbfd1616b7453bfa429a83e295ff818a4919f24f230f21bc",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta21/damage_profile.csv",
+      "destination_sha256": "be7aa1854dc06e444db1b93cd0103a87d5f2b9028ba618391fa5b7f05090d3b6",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\damage_profile.csv",
+      "source_sha256": "be7aa1854dc06e444db1b93cd0103a87d5f2b9028ba618391fa5b7f05090d3b6",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta21/reaction.csv",
+      "destination_sha256": "a26228b79196e5c6a2c92a995e6c79f713a41d0752cc2838097a622b4354fce2",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\reaction.csv",
+      "source_sha256": "a26228b79196e5c6a2c92a995e6c79f713a41d0752cc2838097a622b4354fce2",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta21/resolved_config.json",
+      "destination_sha256": "2d1e5594a6b3bfddfb71b99de245edc077af55a073a1c57fa274bfbc5f08fa5d",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\resolved_config.json",
+      "source_sha256": "2d1e5594a6b3bfddfb71b99de245edc077af55a073a1c57fa274bfbc5f08fa5d",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta21/summary.json",
+      "destination_sha256": "82a3d09063f652c7a1971309d97cb7a318cf3370a895791b5c617961d2e5a20b",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta21\\summary.json",
+      "source_sha256": "82a3d09063f652c7a1971309d97cb7a318cf3370a895791b5c617961d2e5a20b",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta41/convergence.csv",
+      "destination_sha256": "f0b9baa3e072bfa8300f3fcb3d2b663611ab83057c1d73ce8b5229de9d571526",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\convergence.csv",
+      "source_sha256": "f0b9baa3e072bfa8300f3fcb3d2b663611ab83057c1d73ce8b5229de9d571526",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta41/damage_history.csv",
+      "destination_sha256": "90131f71b6ad035fcdf955c4691cf3cb0581280b31e865a3310b2ea0212eb3fa",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\damage_history.csv",
+      "source_sha256": "90131f71b6ad035fcdf955c4691cf3cb0581280b31e865a3310b2ea0212eb3fa",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta41/damage_profile.csv",
+      "destination_sha256": "e67750f7e1e9ba5a61bba127b2a7bca50a349a0d7b798dec034661d490263937",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\damage_profile.csv",
+      "source_sha256": "e67750f7e1e9ba5a61bba127b2a7bca50a349a0d7b798dec034661d490263937",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta41/reaction.csv",
+      "destination_sha256": "d17f78c0def54cb8c9d74217f5202d785093a1a202d71146528dd9cf660c98b3",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\reaction.csv",
+      "source_sha256": "d17f78c0def54cb8c9d74217f5202d785093a1a202d71146528dd9cf660c98b3",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta41/resolved_config.json",
+      "destination_sha256": "30355899923065fbb54a5ff160864ad3aff666bce915da52d16eaaa26b6c22f5",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\resolved_config.json",
+      "source_sha256": "30355899923065fbb54a5ff160864ad3aff666bce915da52d16eaaa26b6c22f5",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta41/summary.json",
+      "destination_sha256": "e55759bba3ec539bab10806f44650af2126de47b3d73b31947758e5e447a6c8d",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta41\\summary.json",
+      "source_sha256": "e55759bba3ec539bab10806f44650af2126de47b3d73b31947758e5e447a6c8d",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta81/convergence.csv",
+      "destination_sha256": "6df11abd2a0467019757cc178bb5f62d218b7d174183f2d32d9d8fbbf28bd62e",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\convergence.csv",
+      "source_sha256": "6df11abd2a0467019757cc178bb5f62d218b7d174183f2d32d9d8fbbf28bd62e",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta81/damage_history.csv",
+      "destination_sha256": "822484c6c0a20992f52d53521db4fe99201f2e6f127dbd2e124d176a1ac43641",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\damage_history.csv",
+      "source_sha256": "822484c6c0a20992f52d53521db4fe99201f2e6f127dbd2e124d176a1ac43641",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta81/damage_profile.csv",
+      "destination_sha256": "79e39eb5ce512e2c8861b85578673df76a596e8ee33f115a908a236a700b5ae6",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\damage_profile.csv",
+      "source_sha256": "79e39eb5ce512e2c8861b85578673df76a596e8ee33f115a908a236a700b5ae6",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta81/reaction.csv",
+      "destination_sha256": "4a7241dd180b670bf317c55203d84dab6aca5d30fc5bef0a2f57e88382180818",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\reaction.csv",
+      "source_sha256": "4a7241dd180b670bf317c55203d84dab6aca5d30fc5bef0a2f57e88382180818",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta81/resolved_config.json",
+      "destination_sha256": "d1afd30594fec2dc66307e95a212352725703bcce730c0c9a93f7131ef5fbe54",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\resolved_config.json",
+      "source_sha256": "d1afd30594fec2dc66307e95a212352725703bcce730c0c9a93f7131ef5fbe54",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/cases/cohesive_ndelta81/summary.json",
+      "destination_sha256": "ea50c6a85354ef6536cb8d47265726eeb7bd52aca7cb028fab6a1d9422203f18",
+      "source_description": "Archived formal database-convergence case",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\cohesive_ndelta81\\summary.json",
+      "source_sha256": "ea50c6a85354ef6536cb8d47265726eeb7bd52aca7cb028fab6a1d9422203f18",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/database_convergence_damage_curves.csv",
+      "destination_sha256": "f8fcb5d9619dfc4877a906017d45208f00b38c924e67d17ada81829f2a33ef6d",
+      "source_description": "Archived formal Figure 5 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_damage_curves.csv",
+      "source_sha256": "f8fcb5d9619dfc4877a906017d45208f00b38c924e67d17ada81829f2a33ef6d",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/database_convergence_damage_profiles.csv",
+      "destination_sha256": "8987f8b5defbe066879ebceb9f87a92edfb4ccc9779b17809a1d04ff78fe9bca",
+      "source_description": "Archived formal Figure 5 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_damage_profiles.csv",
+      "source_sha256": "8987f8b5defbe066879ebceb9f87a92edfb4ccc9779b17809a1d04ff78fe9bca",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/database_convergence_force_curves.csv",
+      "destination_sha256": "354bf503d2e96020bb6c52f58d2605de2b3cd57416e27f9a1268d576c4077667",
+      "source_description": "Archived formal Figure 5 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_force_curves.csv",
+      "source_sha256": "354bf503d2e96020bb6c52f58d2605de2b3cd57416e27f9a1268d576c4077667",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/database_convergence_summary.csv",
+      "destination_sha256": "a000a707a1d3cd701bee5537eafc041151dedc0fdfcdffc37ce80732c35886d6",
+      "source_description": "Archived formal Figure 5 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_summary.csv",
+      "source_sha256": "a000a707a1d3cd701bee5537eafc041151dedc0fdfcdffc37ce80732c35886d6",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/manifest.json",
+      "destination_sha256": "7fe541a20ae85a1132cda6c6c231fee943826bd944cc617624b90cb616af0239",
+      "source_description": "Archived formal Figure 5 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\manifest.json",
+      "source_sha256": "7fe541a20ae85a1132cda6c6c231fee943826bd944cc617624b90cb616af0239",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/database_convergence/mesh_summary.csv",
+      "destination_sha256": "4b11c0eef79d64e4e37130f0e60557bfff534dc279d217d8c1a426612fe06eb7",
+      "source_description": "Archived formal Figure 5 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\mesh_summary.csv",
+      "source_sha256": "4b11c0eef79d64e4e37130f0e60557bfff534dc279d217d8c1a426612fe06eb7",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/Figure4.png",
+      "destination_sha256": "467528691e3ea727a0ed8df115c85c05545514febc5d57def13e47d8156a4528",
+      "source_description": "Final manuscript PNG used for hash comparison",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\docs\\结果整理\\主要文献和图\\图png\\tu8.6\\Figure4.png, kdtree_strict_same_python_query.png",
+      "source_sha256": "467528691e3ea727a0ed8df115c85c05545514febc5d57def13e47d8156a4528",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/Figure5_1.png",
+      "destination_sha256": "e9f5fe9eb8a7998f125bd6bd55c36cc1ee8a2a251eb8fdb1dd6946e47315fc0d",
+      "source_description": "Final manuscript PNG used for hash comparison",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\docs\\结果整理\\主要文献和图\\图png\\tu8.6\\Figure5.1.png, database_convergence_bulk.png",
+      "source_sha256": "e9f5fe9eb8a7998f125bd6bd55c36cc1ee8a2a251eb8fdb1dd6946e47315fc0d",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/Figure5_2.png",
+      "destination_sha256": "5c2e31164a73b241e749b8f2f7e68bb037354814ea7b5a97fefcc3735720ed63",
+      "source_description": "Final manuscript PNG used for hash comparison",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\docs\\结果整理\\主要文献和图\\图png\\tu8.6\\Figure5.2.png, database_convergence_cohesive.png",
+      "source_sha256": "5c2e31164a73b241e749b8f2f7e68bb037354814ea7b5a97fefcc3735720ed63",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/Figure6.png",
+      "destination_sha256": "303bfbb20776199ddb3c92e7c46c62dd185beb89621ce57e36f888e29d6597ae",
+      "source_description": "Final manuscript PNG used for hash comparison",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\docs\\结果整理\\主要文献和图\\图png\\tu8.6\\Figure6.png, mesh_efficiency_kddd_matlab_abaqus.png",
+      "source_sha256": "303bfbb20776199ddb3c92e7c46c62dd185beb89621ce57e36f888e29d6597ae",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/figure_database_convergence_source_data.csv",
+      "destination_sha256": "165acadb481ba82f25771037bb3ded8738cd53923f7115db40fb6bf6d619000e",
+      "source_description": "Archived Figures 4/5 plotted source table",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\computational_efficiency_extensions_times_new_roman\\figure_database_convergence_source_data.csv",
+      "source_sha256": "165acadb481ba82f25771037bb3ded8738cd53923f7115db40fb6bf6d619000e",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/figure_kdtree_production_source_data.csv",
+      "destination_sha256": "bb837429de9bc5d8ef4cb94cd68eb88ea16b354fd3c79da6dbe415d4f373fafe",
+      "source_description": "Archived Figures 4/5 plotted source table",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\computational_efficiency_extensions_times_new_roman\\figure_kdtree_production_source_data.csv",
+      "source_sha256": "bb837429de9bc5d8ef4cb94cd68eb88ea16b354fd3c79da6dbe415d4f373fafe",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/figure_kdtree_query_source_data.csv",
+      "destination_sha256": "04c141136a659cfc5ed552bcc5230dec8ad737b3845b53a343fe1a15c2a67177",
+      "source_description": "Archived Figures 4/5 plotted source table",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\computational_efficiency_extensions_times_new_roman\\figure_kdtree_query_source_data.csv",
+      "source_sha256": "04c141136a659cfc5ed552bcc5230dec8ad737b3845b53a343fe1a15c2a67177",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/figure_metrics.json",
+      "destination_sha256": "6e9d47a0fd8a75c357fbf7f4751cc5eb9e047e9c20ff8a7faded35e6827bf6df",
+      "source_description": "Archived Figures 4/5 plotted source table",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\computational_efficiency_extensions_times_new_roman\\figure_metrics.json",
+      "source_sha256": "6e9d47a0fd8a75c357fbf7f4751cc5eb9e047e9c20ff8a7faded35e6827bf6df",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/mesh_efficiency_kddd_matlab_abaqus_manifest.json",
+      "destination_sha256": "a1e5bc2fb638bc61c0af298a1e2a218ce6fb8d01b40400679819facd4fb7ee1e",
+      "source_description": "Archived Figure 6 plotted source table/manifest",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus_manifest.json",
+      "source_sha256": "a1e5bc2fb638bc61c0af298a1e2a218ce6fb8d01b40400679819facd4fb7ee1e",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/mesh_efficiency_kddd_matlab_abaqus_source.csv",
+      "destination_sha256": "a795a7cf50b2bf39a68bb7bab4fa57db679f5bdbe4bde0c6f4b3067ef398b966",
+      "source_description": "Archived Figure 6 plotted source table/manifest",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus_source.csv",
+      "source_sha256": "a795a7cf50b2bf39a68bb7bab4fa57db679f5bdbe4bde0c6f4b3067ef398b966",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/figures/mesh_efficiency_kddd_matlab_abaqus_speedup.csv",
+      "destination_sha256": "a9180ee4e45d57fd861d31bfd258250595163f6a427562de0f2e00b086523bea",
+      "source_description": "Archived Figure 6 plotted source table/manifest",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus_speedup.csv",
+      "source_sha256": "a9180ee4e45d57fd861d31bfd258250595163f6a427562de0f2e00b086523bea",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/kdtree_query/kdtree_query_correctness.csv",
+      "destination_sha256": "adfe14b0498bfa293b4a75e529c5989c261f58ea89231a447987bfb1312bf64b",
+      "source_description": "Archived Figure 4 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\kdtree_strict_query_benchmark\\kdtree_query_correctness.csv",
+      "source_sha256": "adfe14b0498bfa293b4a75e529c5989c261f58ea89231a447987bfb1312bf64b",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/kdtree_query/kdtree_query_raw_repeats.csv",
+      "destination_sha256": "54e3786e0e1d653cbf9b92388d4f42c87d9492ae4cfea2ebeb7c4ec59d489071",
+      "source_description": "Archived Figure 4 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\kdtree_strict_query_benchmark\\kdtree_query_raw_repeats.csv",
+      "source_sha256": "54e3786e0e1d653cbf9b92388d4f42c87d9492ae4cfea2ebeb7c4ec59d489071",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/kdtree_query/kdtree_query_summary.csv",
+      "destination_sha256": "f1ff2e2374915e6db4bb457273ae8afcee0a717f6db6961fd0a85635474de9f1",
+      "source_description": "Archived Figure 4 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\kdtree_strict_query_benchmark\\kdtree_query_summary.csv",
+      "source_sha256": "f1ff2e2374915e6db4bb457273ae8afcee0a717f6db6961fd0a85635474de9f1",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/kdtree_query/metadata.json",
+      "destination_sha256": "e1fcd7e39e96fbfd94178c4cd1936a3bc6c151655b17a845ceb1091f7fcfdb78",
+      "source_description": "Archived Figure 4 source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\kdtree_strict_query_benchmark\\metadata.json",
+      "source_sha256": "e1fcd7e39e96fbfd94178c4cd1936a3bc6c151655b17a845ceb1091f7fcfdb78",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/mesh_efficiency/abaqus_cyclic_solver_observed.csv",
+      "destination_sha256": "1507a1e2da1414eee7aac3bc7973b84fe86f33d36bbf7c244dc8fd8a80df9351",
+      "source_description": "Archived Figure 6 engineering timing source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\abaqus_cyclic_solver_observed.csv",
+      "source_sha256": "1507a1e2da1414eee7aac3bc7973b84fe86f33d36bbf7c244dc8fd8a80df9351",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/mesh_efficiency/generated_mesh_summary.csv",
+      "destination_sha256": "6e160cdc34955fb9b217f85ee9d5e8caa43a75c43cf7b325a3dde407f8a749e8",
+      "source_description": "Archived Figure 6 engineering timing source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\generated_mesh_summary.csv",
+      "source_sha256": "6e160cdc34955fb9b217f85ee9d5e8caa43a75c43cf7b325a3dde407f8a749e8",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/mesh_efficiency/manifest.json",
+      "destination_sha256": "50daa7e29e98a349efda3b78661e3ee63badd1158935377ba53545ca63de829f",
+      "source_description": "Archived Figure 6 engineering timing source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\manifest.json",
+      "source_sha256": "50daa7e29e98a349efda3b78661e3ee63badd1158935377ba53545ca63de829f",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/mesh_efficiency/matlab_legacy_mesh_summary.csv",
+      "destination_sha256": "6e4bffca1f5d49b1ddf0121c0bf9ca2fb3004d2f69ae7c73ed36b27c130f4a33",
+      "source_description": "Archived Figure 6 engineering timing source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\matlab_legacy_mesh_summary.csv",
+      "source_sha256": "6e4bffca1f5d49b1ddf0121c0bf9ca2fb3004d2f69ae7c73ed36b27c130f4a33",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/mesh_efficiency/matlab_pure_bruteforce_summary.csv",
+      "destination_sha256": "810a7d197d56314b27876771b0027f52b0f2abe92dfc5cdc31dfe16f19f07d2a",
+      "source_description": "Archived Figure 6 engineering timing source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\matlab_pure_bruteforce_summary.csv",
+      "source_sha256": "810a7d197d56314b27876771b0027f52b0f2abe92dfc5cdc31dfe16f19f07d2a",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/reference/mesh_efficiency/python_mesh_efficiency_summary.csv",
+      "destination_sha256": "53304a2486b39bc8e7dd03a0c91c7d63b7d125bdfd014556f4154910b1bab1f1",
+      "source_description": "Archived Figure 6 engineering timing source data",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\python_mesh_efficiency_summary.csv",
+      "source_sha256": "53304a2486b39bc8e7dd03a0c91c7d63b7d125bdfd014556f4154910b1bab1f1",
+      "portable_modifications": []
+    },
+    {
+      "destination": "benchmarks/replot_computational_efficiency_times_new_roman.py",
+      "destination_sha256": "a99942d5d7f42ef83b18528a91a0c3eb64cd58a6472f78e3781abd67a9fbb7ad",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\tools\\replot_computational_efficiency_times_new_roman.py",
+      "source_sha256": "9ff42b4c1e7600a3caf00330ddf97a4f5e68d5100e0d3a5599366ba0f818f49c",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/run_abaqus_cyclic_efficiency.py",
+      "destination_sha256": "45490cfdea08ab03e248495b10f222f617c226f4e31878b674d5a906fb12fbb0",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\run_abaqus_cyclic_efficiency.py",
+      "source_sha256": "c65ae10e16494c5936349b8be2a8c9aa85b37a10c6d0140f1a5efa0b1bb1682c",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/run_database_convergence_benchmark.py",
+      "destination_sha256": "79c9432fea4f77f36cc64c0884561693f1be5ba3963e18fb8e94e0e6a29e44af",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\run_database_convergence_benchmark.py",
+      "source_sha256": "198a6583dc310d72a911ccffb2a53c6282a9d4cde5925532aff99c94088a8a46",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/run_kdtree_strict_query_benchmark.py",
+      "destination_sha256": "89bf94afe7c4afe8923c91c5c3fda6e26ba661962547d203799f7d5ca33a4404",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\run_kdtree_strict_query_benchmark.py",
+      "source_sha256": "6534c4040a0100f6b7d6ee0a33f41675321ce2bd51acdc359324f4f8c254a662",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/run_matlab_pure_bruteforce_efficiency.py",
+      "destination_sha256": "92d07da1c3a11cca16f95f145572ed165d324b7d49cc17da919c63cec20d93e0",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\run_matlab_pure_bruteforce_efficiency.py",
+      "source_sha256": "69c4dc1500aaee781f1ef6af7ac19794ad6ecda3a761735a54260652582275d5",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package"
+      ]
+    },
+    {
+      "destination": "benchmarks/run_mesh_efficiency_sweep.py",
+      "destination_sha256": "f2cd9fcdf2f50ea0746f72f5424481dc8779319686d275989a80cf8093462dd6",
+      "source_description": "Formal Section 4.2 source runner/plotter",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\run_mesh_efficiency_sweep.py",
+      "source_sha256": "c0c02575a6d6de63decd873391bbf9b9b23e5d481fcb6e2ab69cea64f182b4d4",
+      "portable_modifications": [
+        "project roots, output roots and dynamic imports localized to this public package",
+        "trimmed to the three archived one-step KDDD configs"
+      ]
+    },
+    {
+      "destination": "configs/alpha_02_cohesive_only.json",
+      "destination_sha256": "cafb36ef0f0b59351e315dafd24e35c357afebdf5a5faa7806c9006ee622ee46",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\optimized_a02_s24_b20_y156_other_small_20260608\\scale_2p4_Y0_125_coh\\resolved_config.json",
+      "source_sha256": "a385a4140511ed4972c2b3f4079a8d91ba186c12a9ab1ef349bcd589368479e9",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/alpha_02_general.json",
+      "destination_sha256": "af427a7846e43e7f6ebbe943ccf24ec6c99db2475981386aa37c9c898452ed5f",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\optimized_a02_s24_b20_y156_other_small_20260608\\scale_2p4_Y0_125_memb\\resolved_config.json",
+      "source_sha256": "ec234a8cd076e4be33392808c8db5594fa9ef8ad029b8923eb205ef4cf237cbb",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/alpha_05_cohesive_only.json",
+      "destination_sha256": "b97c347dad61fd7bc756bff766dd2fe794d6758eb67b80ac027d3ad31343fd2b",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\optimized_a05_s24_b20_y156_other_small_20260608\\scale_2p4_Y0_125_coh\\resolved_config.json",
+      "source_sha256": "be1e98359277d16618aacc984ef698ff40b06877ce8699ad697a77b0e4a28ecf",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/alpha_05_general.json",
+      "destination_sha256": "a890d5abf27b3d06316dc94d3d31545eecdd4b74533ba6ec30d4a5569f75334c",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\optimized_a05_s24_b20_y156_other_small_20260608\\scale_2p4_Y0_125_memb\\resolved_config.json",
+      "source_sha256": "d1e0e95c8fe7f043a20b559566c58327a2018caa92b5dbf98dae3f58b94c4d3d",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/alpha_08_cohesive_only.json",
+      "destination_sha256": "af970360e84b8b6546106a3b84816aedf9106b45b4236972f00e4c55106c1d45",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\optimized_a08_s24_b20_y156_other_small_20260608\\scale_2p4_Y0_125_coh\\resolved_config.json",
+      "source_sha256": "f735899cff2ae238bcddc1cdda75a68fc43197f4f6e176097c27964029b98828",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/alpha_08_general.json",
+      "destination_sha256": "83e21160d54f8faeef2f6c1903acbda3d0050b460058238b41b22c9a73dd0ce6",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\optimized_a08_s24_b20_y156_other_small_20260608\\scale_2p4_Y0_125_memb\\resolved_config.json",
+      "source_sha256": "7a1648259585d5e0685f7ea4f44fd5a56f7b152521fb6d20dfb4135bc3defe04",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/flat_cohesive_only.json",
+      "destination_sha256": "8c836bf4e7eae1cb1f9dd4853902f55fe1000c3f6938cf6308507e5de871a87c",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\flat_scoh_size_a05_s24_b24_y210_k12_hist056_24_20260612\\scale_2p4_Y0_210_coh\\resolved_config.json",
+      "source_sha256": "8f64211af73f982079c2889095d30005a74fd664a2e40748f415a35d641b28b1",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/flat_general.json",
+      "destination_sha256": "0c68b31e32be4c1444d7e8b21f268620e37d807c824bd4043dd720e8b8583a6a",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\flat_scoh_size_a05_s24_b24_y210_k12_hist056_24_20260612\\scale_2p4_Y0_210_memb\\resolved_config.json",
+      "source_sha256": "365054a68925f89a3670f7d103ff48abcd44082348885f1306d12fa73bf767c3",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/s_cohesive_only.json",
+      "destination_sha256": "4654f52d0fd3407b57e8408959c98490b950fb3dbaba16f932556e192314c23f",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\phys_a05_b12_y112\\scale_2_Y0_112_coh\\resolved_config.json",
+      "source_sha256": "37be7653294ab8bda23865a96601b5dccf3cad8e8bfdd25fea2ad952a09e767d",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "configs/s_general.json",
+      "destination_sha256": "25ea254f0ee3320d41bc65cdc8695ba3c66c8fdd7fda5c93cda5750d1ad6b24f",
+      "source_description": "Resolved configuration of the archived Section 4.3 run",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\phys_a05_b12_y112\\scale_2_Y0_112_memb\\resolved_config.json",
+      "source_sha256": "df96c00bd280f962388168304a888531d00a7da1c50ecb1f8e384802a1f54961",
+      "portable_modifications": [
+        "source_root changed to '..'",
+        "coh_history_data_path changed to null",
+        "coh_history_database_source set to 'generated'"
+      ]
+    },
+    {
+      "destination": "mesh_tools/generate_flat_scoh_size_mesh.py",
+      "destination_sha256": "7be019e5a32648258e1c6f87d882d25427177779728c5f2f0f7dd4201c3962ec",
+      "source_description": "Flat-interface mesh generator",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\tools\\generate_flat_scoh_size_mesh.py",
+      "source_sha256": "7be019e5a32648258e1c6f87d882d25427177779728c5f2f0f7dd4201c3962ec",
+      "portable_modifications": []
+    },
+    {
+      "destination": "reference/materialized_databases/dataset_plot_manifest.json",
+      "destination_sha256": "7f8cc9b43a5c9402c78b9ed0af7837945f1559f676939834a7b341cfac2ee849",
+      "source_description": "Metadata only; referenced NPZ files are intentionally not bundled",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\dataset_plot_manifest.json",
+      "source_sha256": "7f8cc9b43a5c9402c78b9ed0af7837945f1559f676939834a7b341cfac2ee849",
+      "portable_modifications": []
+    },
+    {
+      "destination": "reference/materialized_databases/materialized_database_manifest.json",
+      "destination_sha256": "5baf9d263cd04a4cab23b266878a318506830758dcfbdc3e049154ba08ec33cb",
+      "source_description": "Metadata only; referenced NPZ files are intentionally not bundled",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\materialized_database_manifest.json",
+      "source_sha256": "5baf9d263cd04a4cab23b266878a318506830758dcfbdc3e049154ba08ec33cb",
+      "portable_modifications": []
+    },
+    {
+      "destination": "reference/section_4_3/alpha_metrics.csv",
+      "destination_sha256": "b88c69c1f080856382f85558e4ac480ddbae10e12ec0c2194bf6f9485ce0a8de",
+      "source_description": "Archived plotted Section 4.3 metric CSV",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\publication_refresh_20260728\\slide15_alpha_y156_2x3_cmame_aligned\\alpha_row_grid_metrics.csv",
+      "source_sha256": "b88c69c1f080856382f85558e4ac480ddbae10e12ec0c2194bf6f9485ce0a8de",
+      "portable_modifications": []
+    },
+    {
+      "destination": "reference/section_4_3/flat_metrics.csv",
+      "destination_sha256": "96e610639a2acf9d79461718ad5c598319d217d2486e3347fc1c83a724208442",
+      "source_description": "Archived plotted Section 4.3 metric CSV",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\publication_refresh_20260728\\slide09_flat_y210_cmame_trend5_aligned\\damage_memb_history_metrics.csv",
+      "source_sha256": "96e610639a2acf9d79461718ad5c598319d217d2486e3347fc1c83a724208442",
+      "portable_modifications": []
+    },
+    {
+      "destination": "reference/section_4_3/s_metrics.csv",
+      "destination_sha256": "213678bc0ca04691dd960857508cc5eb9acfd76b737b7e33b7a8faf3684f0479",
+      "source_description": "Archived plotted Section 4.3 metric CSV",
+      "source_absolute_path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\publication_refresh_20260801\\trial_a05_b12_y112_cmame_trend5_font115\\damage_memb_history_metrics.csv",
+      "source_sha256": "213678bc0ca04691dd960857508cc5eb9acfd76b737b7e33b7a8faf3684f0479",
+      "portable_modifications": []
+    }
+  ],
+  "package_local_files": [
+    {
+      "destination": "audit_package.py",
+      "destination_sha256": "de78ae6aa79654b47c73426036d63cf6201dd4b0b540007448be50f145b6b42d",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "expected/dataset_counts.json",
+      "destination_sha256": "607685c036389aa5b83654d0561ffe0a56f47f52ac3e4290632e9a7c6ff87272",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "expected/figure_hashes.json",
+      "destination_sha256": "f729ace007478a88969e417b177ecbaaa36e00f5e63dd2a609bd5b360f3355ec",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "expected/section_4_3_expectations.json",
+      "destination_sha256": "e743e04f51c5def7c8293e0ad7cec03370a1e55cd125fef12c228d877b97507a",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "generate_datasets.py",
+      "destination_sha256": "2751851ea9f907825d48e349e650edfe0b1720a8bcddea9725ae52d68ffb719f",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "package_manifest.json",
+      "destination_sha256": "e39790bea0c74d78dbde1c8a658f1e9626204a4a3c0152eed8502947a390a495",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "postprocess/__init__.py",
+      "destination_sha256": "7d13d9507ed5b9f9b57871df1b984639c543a2b0ede82becadfadf7f9075d562",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "README.md",
+      "destination_sha256": "a713d27fae946c2d8016dd5da8477804d9a26ef2a257f141bfd8b491a6f085ce",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "requirements.txt",
+      "destination_sha256": "0fa98cfb7959b3a2e925402eba99b5590c00b63d79eda7cd0b6dd32983391256",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "run_damage_case.py",
+      "destination_sha256": "a975e1a61ddd85579164b572e0f3debe92db1eeca23a3f616f218b209829a100",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "tests/test_package.py",
+      "destination_sha256": "4ef4eabdab371caf39c07ded1a1da29c386c9373f950a765bbaca4e38f594006",
+      "origin": "portable package authoring or generated metadata"
+    },
+    {
+      "destination": "tools/materialize_and_plot_datasets.py",
+      "destination_sha256": "f91ab59e4752afd197291af6edfc1f0bf730a9a5d3ba1fbb07b14c609f32cbdc",
+      "origin": "portable package authoring or generated metadata"
+    }
+  ]
+}

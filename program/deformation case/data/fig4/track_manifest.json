@@ -1,0 +1,35 @@
+{
+  "figure": "Fig. 4",
+  "paper_track": "display",
+  "numerical_regression_track": "raw",
+  "display_is_quantitative": false,
+  "tracks": [
+    {
+      "alpha": 0.2,
+      "tag": "j2605_a02_shrink2_m005_k060_140_b3",
+      "reference": "data/fig4/interphase_adjusted_data/interphase_adjusted_alpha_0.2.csv",
+      "raw": "data/fig4/interface_raw_solver_data/interface_raw_alpha_0.2.csv",
+      "display": "data/fig4/interface_yspan_aligned_display_data/interface_yspan_aligned_alpha_0.2.csv",
+      "raw_sha256": "a7619753bccf2df7d99fd858066f6f071dd74bdfefc35ac2746d4cfb6d2702be",
+      "display_sha256": "5d058f14ce8df9b5447f52402c968b116751df6b207c07ab13bb1fdee9b646f7"
+    },
+    {
+      "alpha": 0.5,
+      "tag": "j2604_a05_soft_b30",
+      "reference": "data/fig4/interphase_adjusted_data/interphase_adjusted_alpha_0.5.csv",
+      "raw": "data/fig4/interface_raw_solver_data/interface_raw_alpha_0.5.csv",
+      "display": "data/fig4/interface_yspan_aligned_display_data/interface_yspan_aligned_alpha_0.5.csv",
+      "raw_sha256": "925d14ecc50fcee0d00c2c7af3a5d35a3f3d9966615f6e9a3d85139468798947",
+      "display_sha256": "b26c588b833d622c0967e8e85e0e30a99984de550bf3e402741a45264f26c355"
+    },
+    {
+      "alpha": 0.8,
+      "tag": "j2604_a08_soft_b25",
+      "reference": "data/fig4/interphase_adjusted_data/interphase_adjusted_alpha_0.8.csv",
+      "raw": "data/fig4/interface_raw_solver_data/interface_raw_alpha_0.8.csv",
+      "display": "data/fig4/interface_yspan_aligned_display_data/interface_yspan_aligned_alpha_0.8.csv",
+      "raw_sha256": "b537d3462dd107ab6d9836dec6bdbefc0dd7a34fc6be03958cf610e11ba9086f",
+      "display_sha256": "2573ed9cf0e9f35f0d4eea95e67bfb91860d390a54ecbe1e47a41c00bbb450eb"
+    }
+  ]
+}

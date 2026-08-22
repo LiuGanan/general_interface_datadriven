@@ -1,0 +1,39 @@
+{
+  "geometry": "rough_gaussian",
+  "profile_equation": "sum(A_i*exp(-0.5*((x-c_i)/w_i)^2)) - endpoint_linear_baseline",
+  "length": 60.0,
+  "substrate_height": 10.0,
+  "peel_thickness": 0.8,
+  "precrack_length": 6.0,
+  "precrack_arc_length": 6.098045106903265,
+  "interface_arc_length": 64.16443801711178,
+  "bonded_arc_length": 58.06639291020851,
+  "peak_centers": [
+    15.0,
+    45.0
+  ],
+  "peak_heights": [
+    5.0,
+    5.0
+  ],
+  "peak_widths": [
+    5.0,
+    5.0
+  ],
+  "interface_y_min": 0.0,
+  "interface_y_max": 4.9444550934586875,
+  "max_abs_slope": 0.48697870104210106,
+  "max_abs_curvature": 0.19999989339013927,
+  "min_signed_bulk_area": 0.623774324886794,
+  "pattern": "uniform",
+  "period": 6.0,
+  "duty": 1.0,
+  "nx_requested": 8,
+  "nx_effective": 9,
+  "ny_substrate": 5,
+  "ny_peel": 2,
+  "n_interface_elements": 8,
+  "inp_path": "rough2g_c15-45_A5_W5_uniform_L60_a6_tp0p8_nx8_smoke.inp",
+  "mesh_name": "rough2g_c15-45_A5_W5_uniform_L60_a6_tp0p8_nx8_smoke",
+  "profile": "smoke"
+}

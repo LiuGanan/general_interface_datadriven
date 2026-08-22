@@ -1,0 +1,23 @@
+{
+  "design": "one-factor-at-a-time against fully analytic projection",
+  "fixed_solver_chain": "5-18 KDdd normal-opening cohesive benchmark",
+  "load_steps": 80,
+  "bulk_cases": [
+    21,
+    31,
+    41
+  ],
+  "cohesive_n_delta_cases": [
+    21,
+    41,
+    81
+  ],
+  "damage_slices_fixed": 301,
+  "mixed_backend_stopping_rule": "nearest-neighbour index stability plus local compatibility error; the all-analytic zero-distance gate is disabled",
+  "force_error_definition": "RMSE divided by maximum absolute analytic force",
+  "damage_error_definition": "absolute RMSE against analytic maximum-damage history",
+  "force_curve": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_force_curves.csv",
+  "damage_curve": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_damage_curves.csv",
+  "damage_profiles": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_damage_profiles.csv",
+  "summary": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\VScoh\\result_compare\\experiments\\database_convergence_benchmark\\database_convergence_summary.csv"
+}

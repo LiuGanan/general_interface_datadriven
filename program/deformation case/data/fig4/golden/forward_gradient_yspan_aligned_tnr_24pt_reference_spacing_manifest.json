@@ -1,0 +1,29 @@
+{
+  "figure": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.png",
+  "vector_exports": [
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.svg",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.pdf"
+  ],
+  "high_resolution_export": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.tiff",
+  "source_data": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing_source_data.csv",
+  "quality_assurance": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing_qa.json",
+  "caption": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing_caption.txt",
+  "source_program": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\tools_common\\plot_job2_forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.py",
+  "coordinate_basis": "Archived positive-gradient y-span-aligned display coordinates used by the initial three-panel figure. No coordinate transform was added in this redraw.",
+  "panel_title_fields": [
+    "alpha",
+    "Kt/Kn"
+  ],
+  "legend_center_axes": [
+    0.68,
+    0.53
+  ],
+  "panel_labels": [
+    "(a)",
+    "(b)",
+    "(c)"
+  ],
+  "font": "Times New Roman",
+  "font_size_pt": 24.0,
+  "grid": false
+}

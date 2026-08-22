@@ -1,0 +1,2 @@
+mesh_name,filename,path,n_nodes,n_elements,n_interface_elements
+dbconv_normal_L20_H4_nx80_ny4,generated_meshes/dbconv_normal_L20_H4_nx80_ny4,D:\HNU2025-2027\datadriven\Data_Driven_mainfold_matlab\MEDD_interface\26-5-18-python-KDtree\ABAQUS_FILE\generated_meshes\dbconv_normal_L20_H4_nx80_ny4.inp,810,720,80

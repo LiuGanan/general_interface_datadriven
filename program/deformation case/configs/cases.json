@@ -1,0 +1,47 @@
+{
+  "cases": [
+    {
+      "config": "configs/forward_alpha02.json",
+      "figure": "Fig. 4",
+      "gradient": "forward",
+      "alpha": 0.2,
+      "tag": "j2605_a02_shrink2_m005_k060_140_b3"
+    },
+    {
+      "config": "configs/forward_alpha05.json",
+      "figure": "Fig. 4",
+      "gradient": "forward",
+      "alpha": 0.5,
+      "tag": "j2604_a05_soft_b30"
+    },
+    {
+      "config": "configs/forward_alpha08.json",
+      "figure": "Fig. 4",
+      "gradient": "forward",
+      "alpha": 0.8,
+      "tag": "j2604_a08_soft_b25"
+    },
+    {
+      "config": "configs/reverse_alpha02.json",
+      "figure": "Fig. 5",
+      "gradient": "reverse",
+      "alpha": 0.2,
+      "tag": "reverse_fixed_a02"
+    },
+    {
+      "config": "configs/reverse_alpha05.json",
+      "figure": "Fig. 5",
+      "gradient": "reverse",
+      "alpha": 0.5,
+      "tag": "revopen_a05_k82_n96_r3"
+    },
+    {
+      "config": "configs/reverse_alpha08.json",
+      "figure": "Fig. 5",
+      "gradient": "reverse",
+      "alpha": 0.8,
+      "tag": "revopen_a08_k79_n51_r6"
+    }
+  ],
+  "smoke": "configs/smoke.json"
+}

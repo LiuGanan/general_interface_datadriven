@@ -1,0 +1,289 @@
+Method,InitialX_mm,D
+Abaqus,6.1875,0.9937210381031036
+Abaqus,6.5625,0.99483785033226
+Abaqus,6.9375,0.9933758974075316
+Abaqus,7.3125,1.0
+Abaqus,7.6875,0.9950478971004486
+Abaqus,8.0625,0.9976530373096466
+Abaqus,8.4375,0.9983327686786652
+Abaqus,8.8125,0.997477412223816
+Abaqus,9.1875,0.9953639805316924
+Abaqus,9.5625,1.0
+Abaqus,9.9375,0.9972595274448396
+Abaqus,10.3125,1.0
+Abaqus,10.6875,0.9977811574935912
+Abaqus,11.0625,1.0
+Abaqus,11.4375,0.9999164938926696
+Abaqus,11.8125,0.9989764392375946
+Abaqus,12.1875,0.9565304517745972
+Abaqus,12.5625,0.8031589090824127
+Abaqus,12.9375,0.3985793441534042
+Abaqus,13.3125,0.0463876277208328
+Abaqus,13.6875,0.0
+Abaqus,14.0625,0.0
+Abaqus,14.4375,0.0
+Abaqus,14.8125,0.0
+Abaqus,15.1875,0.0
+Abaqus,15.5625,0.0
+Abaqus,15.9375,0.0
+Abaqus,16.3125,0.0
+Abaqus,16.6875,0.0
+Abaqus,17.0625,0.0
+Abaqus,17.4375,0.0
+Abaqus,17.8125,0.0
+Abaqus,18.1875,0.0
+Abaqus,18.5625,0.0
+Abaqus,18.9375,0.0
+Abaqus,19.3125,0.0
+Abaqus,19.6875,0.0
+Abaqus,20.0625,0.0
+Abaqus,20.4375,0.0
+Abaqus,20.8125,0.0
+Abaqus,21.1875,0.0
+Abaqus,21.5625,0.0
+Abaqus,21.9375,0.0
+Abaqus,22.3125,0.0
+Abaqus,22.6875,0.0
+Abaqus,23.0625,0.0
+Abaqus,23.4375,0.0
+Abaqus,23.8125,0.0
+Abaqus,24.1875,0.0
+Abaqus,24.5625,0.0
+Abaqus,24.9375,0.0
+Abaqus,25.3125,0.0
+Abaqus,25.6875,0.0
+Abaqus,26.0625,0.0
+Abaqus,26.4375,0.0
+Abaqus,26.8125,0.0
+Abaqus,27.1875,0.0
+Abaqus,27.5625,0.0
+Abaqus,27.9375,0.0
+Abaqus,28.3125,0.0
+Abaqus,28.6875,0.0
+Abaqus,29.0625,0.0
+Abaqus,29.4375,0.0
+Abaqus,29.8125,0.0
+Abaqus,30.1875,0.0
+Abaqus,30.5625,0.0
+Abaqus,30.9375,0.0
+Abaqus,31.3125,0.0
+Abaqus,31.6875,0.0
+Abaqus,32.0625,0.0
+Abaqus,32.4375,0.0
+Abaqus,32.8125,0.0
+Abaqus,33.1875,0.0
+Abaqus,33.5625,0.0
+Abaqus,33.9375,0.0
+Abaqus,34.3125,0.0
+Abaqus,34.6875,0.0
+Abaqus,35.0625,0.0
+Abaqus,35.4375,0.0
+Abaqus,35.8125,0.0
+Abaqus,36.1875,0.0
+Abaqus,36.5625,0.0
+Abaqus,36.9375,0.0
+Abaqus,37.3125,0.0
+Abaqus,37.6875,0.0
+Abaqus,38.0625,0.0
+Abaqus,38.4375,0.0
+Abaqus,38.8125,0.0
+Abaqus,39.1875,0.0
+Abaqus,39.5625,0.0
+Abaqus,39.9375,0.0
+Abaqus,40.3125,0.0
+Abaqus,40.6875,0.0
+Abaqus,41.0625,0.0
+Abaqus,41.4375,0.0
+Abaqus,41.8125,0.0
+Abaqus,42.1875,0.0
+Abaqus,42.5625,0.0
+Abaqus,42.9375,0.0
+Abaqus,43.3125,0.0
+Abaqus,43.6875,0.0
+Abaqus,44.0625,0.0
+Abaqus,44.4375,0.0
+Abaqus,44.8125,0.0
+Abaqus,45.1875,0.0
+Abaqus,45.5625,0.0
+Abaqus,45.9375,0.0
+Abaqus,46.3125,0.0
+Abaqus,46.6875,0.0
+Abaqus,47.0625,0.0
+Abaqus,47.4375,0.0
+Abaqus,47.8125,0.0
+Abaqus,48.1875,0.0
+Abaqus,48.5625,0.0
+Abaqus,48.9375,0.0
+Abaqus,49.3125,0.0
+Abaqus,49.6875,0.0
+Abaqus,50.0625,0.0
+Abaqus,50.4375,0.0
+Abaqus,50.8125,0.0
+Abaqus,51.1875,0.0
+Abaqus,51.5625,0.0
+Abaqus,51.9375,0.0
+Abaqus,52.3125,0.0
+Abaqus,52.6875,0.0
+Abaqus,53.0625,0.0
+Abaqus,53.4375,0.0
+Abaqus,53.8125,0.0
+Abaqus,54.1875,0.0
+Abaqus,54.5625,0.0
+Abaqus,54.9375,0.0
+Abaqus,55.3125,0.0
+Abaqus,55.6875,0.0
+Abaqus,56.0625,0.0
+Abaqus,56.4375,0.0
+Abaqus,56.8125,0.0
+Abaqus,57.1875,0.0
+Abaqus,57.5625,0.0
+Abaqus,57.9375,0.0
+Abaqus,58.3125,0.0
+Abaqus,58.6875,0.0
+Abaqus,59.0625,0.0
+Abaqus,59.4375,0.0
+Abaqus,59.8125,0.0
+KDDD (KD-tree accelerated),6.1875,1.0
+KDDD (KD-tree accelerated),6.5625,1.0
+KDDD (KD-tree accelerated),6.9375,1.0
+KDDD (KD-tree accelerated),7.3125,1.0
+KDDD (KD-tree accelerated),7.6875,1.0
+KDDD (KD-tree accelerated),8.0625,1.0
+KDDD (KD-tree accelerated),8.4375,1.0
+KDDD (KD-tree accelerated),8.8125,1.0
+KDDD (KD-tree accelerated),9.1875,1.0
+KDDD (KD-tree accelerated),9.5625,1.0
+KDDD (KD-tree accelerated),9.9375,1.0
+KDDD (KD-tree accelerated),10.3125,1.0
+KDDD (KD-tree accelerated),10.6875,1.0
+KDDD (KD-tree accelerated),11.0625,1.0
+KDDD (KD-tree accelerated),11.4375,1.0
+KDDD (KD-tree accelerated),11.8125,1.0
+KDDD (KD-tree accelerated),12.1875,0.9830177903691037
+KDDD (KD-tree accelerated),12.5625,0.8681884867476919
+KDDD (KD-tree accelerated),12.9375,0.5946677191180818
+KDDD (KD-tree accelerated),13.3125,0.09672156151572636
+KDDD (KD-tree accelerated),13.6875,0.006639248443414751
+KDDD (KD-tree accelerated),14.0625,0.0027247133241843
+KDDD (KD-tree accelerated),14.4375,0.0008085790091173399
+KDDD (KD-tree accelerated),14.8125,4.0659448532669195e-05
+KDDD (KD-tree accelerated),15.1875,1.5719257273555402e-05
+KDDD (KD-tree accelerated),15.5625,1.4863963122446414e-06
+KDDD (KD-tree accelerated),15.9375,3.562521573502724e-07
+KDDD (KD-tree accelerated),16.3125,5.854137175020924e-09
+KDDD (KD-tree accelerated),16.6875,0.0
+KDDD (KD-tree accelerated),17.0625,0.0
+KDDD (KD-tree accelerated),17.4375,0.0
+KDDD (KD-tree accelerated),17.8125,0.0
+KDDD (KD-tree accelerated),18.1875,0.0
+KDDD (KD-tree accelerated),18.562499999999996,0.0
+KDDD (KD-tree accelerated),18.9375,0.0
+KDDD (KD-tree accelerated),19.3125,0.0
+KDDD (KD-tree accelerated),19.687499999999996,0.0
+KDDD (KD-tree accelerated),20.0625,0.0
+KDDD (KD-tree accelerated),20.4375,0.0
+KDDD (KD-tree accelerated),20.8125,0.0
+KDDD (KD-tree accelerated),21.1875,0.0
+KDDD (KD-tree accelerated),21.5625,0.0
+KDDD (KD-tree accelerated),21.9375,0.0
+KDDD (KD-tree accelerated),22.3125,0.0
+KDDD (KD-tree accelerated),22.6875,0.0
+KDDD (KD-tree accelerated),23.0625,0.0
+KDDD (KD-tree accelerated),23.4375,0.0
+KDDD (KD-tree accelerated),23.8125,0.0
+KDDD (KD-tree accelerated),24.187499999999996,0.0
+KDDD (KD-tree accelerated),24.5625,0.0
+KDDD (KD-tree accelerated),24.9375,0.0
+KDDD (KD-tree accelerated),25.312499999999996,0.0
+KDDD (KD-tree accelerated),25.6875,0.0
+KDDD (KD-tree accelerated),26.0625,0.0
+KDDD (KD-tree accelerated),26.437499999999996,0.0
+KDDD (KD-tree accelerated),26.8125,0.0
+KDDD (KD-tree accelerated),27.1875,0.0
+KDDD (KD-tree accelerated),27.562499999999996,0.0
+KDDD (KD-tree accelerated),27.9375,0.0
+KDDD (KD-tree accelerated),28.3125,0.0
+KDDD (KD-tree accelerated),28.687499999999996,0.0
+KDDD (KD-tree accelerated),29.0625,0.0
+KDDD (KD-tree accelerated),29.4375,0.0
+KDDD (KD-tree accelerated),29.812499999999996,0.0
+KDDD (KD-tree accelerated),30.1875,0.0
+KDDD (KD-tree accelerated),30.5625,0.0
+KDDD (KD-tree accelerated),30.937499999999996,0.0
+KDDD (KD-tree accelerated),31.3125,0.0
+KDDD (KD-tree accelerated),31.6875,0.0
+KDDD (KD-tree accelerated),32.0625,0.0
+KDDD (KD-tree accelerated),32.4375,0.0
+KDDD (KD-tree accelerated),32.8125,0.0
+KDDD (KD-tree accelerated),33.1875,0.0
+KDDD (KD-tree accelerated),33.5625,0.0
+KDDD (KD-tree accelerated),33.9375,0.0
+KDDD (KD-tree accelerated),34.3125,0.0
+KDDD (KD-tree accelerated),34.6875,0.0
+KDDD (KD-tree accelerated),35.0625,0.0
+KDDD (KD-tree accelerated),35.4375,0.0
+KDDD (KD-tree accelerated),35.8125,0.0
+KDDD (KD-tree accelerated),36.1875,0.0
+KDDD (KD-tree accelerated),36.5625,0.0
+KDDD (KD-tree accelerated),36.9375,0.0
+KDDD (KD-tree accelerated),37.3125,0.0
+KDDD (KD-tree accelerated),37.6875,0.0
+KDDD (KD-tree accelerated),38.0625,0.0
+KDDD (KD-tree accelerated),38.4375,0.0
+KDDD (KD-tree accelerated),38.8125,0.0
+KDDD (KD-tree accelerated),39.1875,0.0
+KDDD (KD-tree accelerated),39.5625,0.0
+KDDD (KD-tree accelerated),39.9375,0.0
+KDDD (KD-tree accelerated),40.3125,0.0
+KDDD (KD-tree accelerated),40.6875,0.0
+KDDD (KD-tree accelerated),41.0625,0.0
+KDDD (KD-tree accelerated),41.4375,0.0
+KDDD (KD-tree accelerated),41.8125,0.0
+KDDD (KD-tree accelerated),42.1875,0.0
+KDDD (KD-tree accelerated),42.5625,0.0
+KDDD (KD-tree accelerated),42.9375,0.0
+KDDD (KD-tree accelerated),43.3125,0.0
+KDDD (KD-tree accelerated),43.6875,0.0
+KDDD (KD-tree accelerated),44.0625,0.0
+KDDD (KD-tree accelerated),44.4375,0.0
+KDDD (KD-tree accelerated),44.8125,0.0
+KDDD (KD-tree accelerated),45.1875,0.0
+KDDD (KD-tree accelerated),45.5625,0.0
+KDDD (KD-tree accelerated),45.9375,0.0
+KDDD (KD-tree accelerated),46.3125,0.0
+KDDD (KD-tree accelerated),46.6875,0.0
+KDDD (KD-tree accelerated),47.0625,0.0
+KDDD (KD-tree accelerated),47.4375,0.0
+KDDD (KD-tree accelerated),47.8125,0.0
+KDDD (KD-tree accelerated),48.1875,0.0
+KDDD (KD-tree accelerated),48.5625,0.0
+KDDD (KD-tree accelerated),48.9375,0.0
+KDDD (KD-tree accelerated),49.3125,0.0
+KDDD (KD-tree accelerated),49.6875,0.0
+KDDD (KD-tree accelerated),50.0625,0.0
+KDDD (KD-tree accelerated),50.4375,0.0
+KDDD (KD-tree accelerated),50.8125,0.0
+KDDD (KD-tree accelerated),51.1875,0.0
+KDDD (KD-tree accelerated),51.5625,0.0
+KDDD (KD-tree accelerated),51.9375,0.0
+KDDD (KD-tree accelerated),52.3125,0.0
+KDDD (KD-tree accelerated),52.6875,0.0
+KDDD (KD-tree accelerated),53.0625,0.0
+KDDD (KD-tree accelerated),53.4375,0.0
+KDDD (KD-tree accelerated),53.8125,0.0
+KDDD (KD-tree accelerated),54.1875,0.0
+KDDD (KD-tree accelerated),54.5625,0.0
+KDDD (KD-tree accelerated),54.9375,0.0
+KDDD (KD-tree accelerated),55.3125,0.0
+KDDD (KD-tree accelerated),55.6875,0.0
+KDDD (KD-tree accelerated),56.0625,0.0
+KDDD (KD-tree accelerated),56.4375,0.0
+KDDD (KD-tree accelerated),56.8125,0.0
+KDDD (KD-tree accelerated),57.1875,0.0
+KDDD (KD-tree accelerated),57.5625,0.0
+KDDD (KD-tree accelerated),57.9375,0.0
+KDDD (KD-tree accelerated),58.3125,0.0
+KDDD (KD-tree accelerated),58.6875,0.0
+KDDD (KD-tree accelerated),59.0625,0.0
+KDDD (KD-tree accelerated),59.4375,0.0
+KDDD (KD-tree accelerated),59.8125,0.0

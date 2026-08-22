@@ -1,0 +1,4 @@
+# Preserve the audited working-tree bytes, including historical CRLF files.
+# Several provenance and mesh-regression checks intentionally use SHA-256 over
+# exact bytes; automatic EOL normalization would invalidate those records.
+* -text whitespace=-cr-at-eol,-blank-at-eof

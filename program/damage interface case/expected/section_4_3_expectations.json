@@ -1,0 +1,21 @@
+{
+  "scope": "Archived manuscript result checks; not smoke-run tolerances.",
+  "flat": {
+    "source": "reference/section_4_3/flat_metrics.csv",
+    "final_load_factor": 2.4,
+    "general_max_damage": 0.3,
+    "cohesive_only_max_damage": 0.1733333333333333
+  },
+  "s_interface": {
+    "source": "reference/section_4_3/s_metrics.csv",
+    "final_load_factor": 2.0,
+    "general_max_damage": 0.38,
+    "cohesive_only_max_damage": 0.1533333333333333
+  },
+  "alpha_sweep": {
+    "source": "reference/section_4_3/alpha_metrics.csv",
+    "alphas": [0.2, 0.5, 0.8],
+    "general_alpha_05_max_damage": 0.24,
+    "cohesive_only_max_damage_all_alphas": 0.3883333333333333
+  }
+}

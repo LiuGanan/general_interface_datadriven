@@ -1,0 +1,66 @@
+{
+  "opening_by_alpha": {
+    "0.2": {
+      "case": "reverse_fixed_a02",
+      "sample_count": 401,
+      "mean_jump_norm": 0.9706232140462379,
+      "mean_signed_normal_gap": 0.5659965279827692,
+      "minimum_signed_normal_gap": 0.060292763240569536,
+      "maximum_signed_normal_gap": 1.0200368181436958,
+      "curve_intersection_count": 0
+    },
+    "0.5": {
+      "case": "revopen_a05_k82_n96_r3",
+      "sample_count": 401,
+      "mean_jump_norm": 1.3459231185702318,
+      "mean_signed_normal_gap": 0.8070005189956998,
+      "minimum_signed_normal_gap": 0.004650935595665047,
+      "maximum_signed_normal_gap": 1.4829761119754548,
+      "curve_intersection_count": 0,
+      "baseline_case": "reverse_ctrlem_a05_k82_n213_em90_safem270_b25_lp5",
+      "baseline": {
+        "sample_count": 401,
+        "mean_jump_norm": 0.9165874634496078,
+        "mean_signed_normal_gap": 0.5949389482450885,
+        "minimum_signed_normal_gap": 0.31763171964455994,
+        "maximum_signed_normal_gap": 0.9542365346869585,
+        "curve_intersection_count": 0
+      },
+      "target_factor": 1.5,
+      "mean_jump_norm_factor": 1.4684066412001804,
+      "mean_normal_gap_factor": 1.356442575118231,
+      "relative_target_error": 0.021062239199879745,
+      "target_met_within_tolerance": true
+    },
+    "0.8": {
+      "case": "revopen_a08_k79_n51_r6",
+      "sample_count": 401,
+      "mean_jump_norm": 2.04459886663761,
+      "mean_signed_normal_gap": 1.3558070904597213,
+      "minimum_signed_normal_gap": 0.11270036255225563,
+      "maximum_signed_normal_gap": 2.2826416562391847,
+      "curve_intersection_count": 0,
+      "baseline_case": "reverse_ctrlem_a08_k79_n204_em26_safem260_b25_lp5",
+      "baseline": {
+        "sample_count": 401,
+        "mean_jump_norm": 1.0015887963086028,
+        "mean_signed_normal_gap": 0.6669718398889202,
+        "minimum_signed_normal_gap": 0.06710507838612206,
+        "maximum_signed_normal_gap": 1.005706220327435,
+        "curve_intersection_count": 0
+      },
+      "target_factor": 2.0,
+      "mean_jump_norm_factor": 2.0413555684459173,
+      "mean_normal_gap_factor": 2.0327801106048526,
+      "relative_target_error": 0.02067778422295863,
+      "target_met_within_tolerance": true
+    }
+  },
+  "relative_target_tolerance": 0.05,
+  "all_coordinates_unchanged": true,
+  "all_final_curve_intersection_counts_zero": true,
+  "all_evaluated_loads_intersection_free": true,
+  "all_final_signed_normal_gaps_nonnegative": true,
+  "calibrated_cases_all_steps_converged": true,
+  "calibrated_opening_targets_met": true
+}

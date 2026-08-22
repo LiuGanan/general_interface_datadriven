@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "prepared_on": "2026-08-22",
+  "case": "strict model-free double-Gaussian rough-interface peel, adopted stable U7 window",
+  "destination": "manuscript/sourceCode/program/peel case",
+  "source_repository": {
+    "path": "MEDD_interface/26-7-10-python-KDtree",
+    "git_head": "eb88ddd6262a08b49975d8880cf97632aee083f2",
+    "branch": "experiment/energy-umat-peel",
+    "worktree_clean": false,
+    "warning": "The adopted solver existed in a dirty worktree. Core files below were copied from the current working-tree bytes, not reconstructed from Git HEAD."
+  },
+  "adopted_source_records": [
+    {
+      "path": "VScoh/params_rough_peel_strict_model_free_norelease_u7.json",
+      "bytes": 4119,
+      "sha256": "0B87FAF99D9A0481E5DCE9BF1376EFE4F682A199BE7DC321FF2500FA8AA7ACA1"
+    },
+    {
+      "path": "VScoh/rough_peel_projection_ablation_config.json",
+      "bytes": 417,
+      "sha256": "502A27E298800071CC646A92F2C90609CD9E04C4046046A65A1F76146210F571"
+    },
+    {
+      "path": "result_compare/figures/rough_strict_mf_norelease_clreg16_kinematic_fp_relax05_iter80_u7_v1/projected_pair/resolved_run_config.json",
+      "bytes": 11801,
+      "sha256": "248CF4FA604F0389E4C24218722F897B6F5714EAC5F276C01BC903FF4DBEB4AD"
+    },
+    {
+      "path": "VScoh/result_compare/figures/strict_kddd_stable_u7/figure_manifest_u7.json",
+      "bytes": 4175,
+      "sha256": "CF799A3349862553113178CDDAF350AABC4957B1986D0325B864EFCD33D07A5F"
+    }
+  ],
+  "copied_runtime_files": [
+    {
+      "source": "KDdd/__init__.py",
+      "destination": "KDdd/__init__.py",
+      "bytes": 320,
+      "sha256": "54445C2D7A1CA0EF69525E3725CFA903392ABB2B4B3560006A2E282A5684DDCA"
+    },
+    {
+      "source": "KDdd/config.py",
+      "destination": "KDdd/config.py",
+      "bytes": 61525,
+      "sha256": "614C912F58C3DDBBF2983E1D08DD0819EFBA48789D5EE0C16138A2E674822131"
+    },
+    {
+      "source": "KDdd/mesh.py",
+      "destination": "KDdd/mesh.py",
+      "bytes": 20624,
+      "sha256": "881B1C51F10C3808A9527EDDB0E89B38A6A1FADA471D50049E3CBF9286C33AA2"
+    },
+    {
+      "source": "KDdd/fe.py",
+      "destination": "KDdd/fe.py",
+      "bytes": 71194,
+      "sha256": "9326035BE2756FBA5AC0DAD16BD435079C8FA162FE8F6768A325FB445C6524BC"
+    },
+    {
+      "source": "KDdd/projectors.py",
+      "destination": "KDdd/projectors.py",
+      "bytes": 192365,
+      "sha256": "8A28F6BF76057CA0EE72D92A5413E2541C4796BB6E0BE84E8591E60DFEDF27A2"
+    },
+    {
+      "source": "KDdd/rebalance.py",
+      "destination": "KDdd/rebalance.py",
+      "bytes": 27449,
+      "sha256": "5575E5103A2B5996486BCC42AF7ADFD569E4E4C7E02A35216775F38BEE2CEA16"
+    },
+    {
+      "source": "KDdd/solver.py",
+      "destination": "KDdd/solver.py",
+      "bytes": 237342,
+      "sha256": "228BD97C037691C04BB87C332F1C796CDC72F8F986DAF1D0CBC44EF86756DA11"
+    }
+  ],
+  "copied_case_assets": [
+    {
+      "source": "ABAQUS_FILE/generated_meshes/rough2g_c15-45_A5_W5_uniform_L60_a6_tp0p8_nx160.inp",
+      "destination": "mesh/rough2g_c15-45_A5_W5_uniform_L60_a6_tp0p8_nx160.inp",
+      "bytes": 88583,
+      "sha256": "E14922F2B27BE9E36FBAF28A820F0B0C179CB7B52BCF57F9CAADAED5D430FC58"
+    },
+    {
+      "source": "ABAQUS_FILE/generated_jobs/rough_peel_double_peak_L60_A5_W5_nx160_neo_hookean_U8_medd_uvarm.inp",
+      "destination": "abaqus/rough_peel_double_peak_L60_A5_W5_nx160_neo_hookean_U8_medd_uvarm.inp",
+      "bytes": 104500,
+      "sha256": "2AB223032F73F3547E9CBC488A2D8610ED529C7E4B583E4FFD5EEB3A28F39A43"
+    },
+    {
+      "source": "ABAQUS_FILE/extract_rough_peel_odb.py",
+      "destination": "abaqus/extract_rough_peel_odb.py",
+      "bytes": 23079,
+      "sha256": "2DA3783CA84B47D9F145ABEF2F1F146680CB479CF14776F8C1E1A95192BC4AB1"
+    },
+    {
+      "source": "ABAQUS_FILE/user_subroutines/uvarm_medd_bilinear_rough_peel.for",
+      "destination": "abaqus/uvarm_medd_bilinear_rough_peel.for",
+      "bytes": 3287,
+      "sha256": "28D11D0090CA791E6C430774C887AE039D8E232655A400F0A9BE02758211797C"
+    }
+  ],
+  "reference_tables": [
+    {
+      "source": "VScoh/result_compare/figures/strict_kddd_stable_u7/reaction_comparison_u7.csv",
+      "destination": "reference/u7/reaction_comparison_u7.csv",
+      "sha256": "41449160E0C154E23A70978E4B8BE32B28E80AA69CD43C2AD15933C43E71E4B9"
+    },
+    {
+      "source": "VScoh/result_compare/figures/strict_kddd_stable_u7/damage_front_history_u7.csv",
+      "destination": "reference/u7/damage_front_history_u7.csv",
+      "sha256": "4321B8DAEEF34F91D55911C2DE413610956D6039475A088699D3053643C7C4E9"
+    },
+    {
+      "source": "VScoh/result_compare/figures/strict_kddd_stable_u7/final_damage_profiles_u7.csv",
+      "destination": "reference/u7/final_damage_profiles_u7.csv",
+      "sha256": "59BDB49185D28A4FA059FFED265233F7B9ACA7CB0896D9AEE30AEC253303BBF9"
+    },
+    {
+      "source": "VScoh/result_compare/figures/strict_kddd_stable_u7/final_centerlines_u7.csv",
+      "destination": "reference/u7/final_centerlines_u7.csv",
+      "sha256": "E7348031BAE06CCD4546B55C9E4B90E1FBA69452CD3726979A76B0042FB5B7C0"
+    },
+    {
+      "source": "VScoh/result_compare/figures/strict_kddd_stable_u7/rebalance_residual_u7.csv",
+      "destination": "reference/u7/rebalance_residual_u7.csv",
+      "sha256": "82BF82307CE5DB8045C96CC1DE68DBCDD73724BF98726CD50FE93F6DF5CD5407"
+    },
+    {
+      "source": "VScoh/result_compare/figures/strict_kddd_stable_u7/metrics_u7.json",
+      "destination": "expected/metrics_u7.json",
+      "sha256": "CAD7CFA2129651990A3E13B15D034A730845324230E01B51D1EDB08D068EE256"
+    }
+  ],
+  "derived_programs": [
+    {
+      "destination": "run_case.py",
+      "sha256": "FC6251762E6AF0897D56FC24F823C5CDD4554F5503F96F512082A3BBE0175E47",
+      "derived_from": [
+        {
+          "path": "VScoh/run_pure_dd.py",
+          "sha256": "AEE0BE83E424A2C8D3369206CE0E26BAD0DF411523D9A525082A979ED9129B49"
+        },
+        {
+          "path": "VScoh/params_rough_peel_strict_model_free_norelease_u7.json",
+          "sha256": "0B87FAF99D9A0481E5DCE9BF1376EFE4F682A199BE7DC321FF2500FA8AA7ACA1"
+        }
+      ],
+      "scope": "single full/smoke adopted-case entry; dataset generation and case matrices removed"
+    },
+    {
+      "destination": "generate_datasets.py",
+      "sha256": "F37297F88154AB9BDE35386DC98FC12F4CDDE6C3E0EC844ABB701078C12FF1F8",
+      "derived_from": [
+        {
+          "path": "VScoh/tools/generate_objective_bulk_database.py",
+          "sha256": "462439D793055E92E676BE252D62F73953EAD59952C87E7E21E1327DBFED5B1E"
+        },
+        {
+          "path": "VScoh/run_pure_dd.py",
+          "sha256": "AEE0BE83E424A2C8D3369206CE0E26BAD0DF411523D9A525082A979ED9129B49"
+        }
+      ],
+      "scope": "deterministic bulk and bilinear cohesive databases only"
+    },
+    {
+      "destination": "mesh/generate_rough_peel_mesh.py",
+      "sha256": "FEDE40BAE220EBA11BF433F75249EE09A1B3948C185666A93C356F122B38C07E",
+      "derived_from": [
+        {
+          "path": "tools_common/generate_rough_peel_mesh.py at Git HEAD",
+          "sha256": "1B23CDDD126D476B59671EEE547E6792FC4EE790D625C2626D9BE42D4B918899"
+        },
+        {
+          "path": "tools_common/generate_patterned_peel_mesh.py at Git HEAD; four generic helpers only",
+          "sha256": "BD0D943F6395832486596541E9F9CCF6383441AE573E751FCACBEC0424C56708"
+        }
+      ],
+      "scope": "double-Gaussian uniformly bonded mesh only; patterned and preview branches removed"
+    },
+    {
+      "destination": "postprocess/plot_u7.py",
+      "sha256": "1CA66E24B06E33DAF36EA2BCF739600DBEAEEB0ED04559AA8A31AB68F52680E0",
+      "derived_from": [
+        {
+          "path": "VScoh/tools/plot_strict_kddd_stable_u7.py",
+          "sha256": "C59E78B86ECA32D254A120E88E4358F802F10AFB9231452E63C05D733D115084"
+        }
+      ],
+      "scope": "frozen U7 metric verification and compact audit plot only"
+    }
+  ],
+  "generated_smoke_metadata": [
+    {
+      "path": "data/smoke/bulk/rough_peel_bulk_objective_metadata.json",
+      "sha256": "8DF73A2C8CE5E7EC050C44385FE53B6A4004034BA18E0BB55B112C52D9C62591"
+    },
+    {
+      "path": "data/smoke/cohesive/rough_peel_bilinear_generic_refined_v1.json",
+      "sha256": "C152B840207025D1D4B6FC7A0B135F410D16B9651DE8BCF959A19EE2C2F67438"
+    },
+    {
+      "path": "data/smoke/generated_manifest.json",
+      "sha256": "C82365A4A199CC755C14AE2D2B870F7C07ABF1BC7DB57491722AE66297D7BB6C"
+    }
+  ],
+  "original_full_datasets_not_copied": [
+    {
+      "source": "train/datasets/bulk/rough_peel_objective_generic_refined_v1/rough_peel_bulk_strong_objective.npz",
+      "bytes": 19018015,
+      "states": 484471,
+      "sha256": "41BFC683428EF962609FDF72EA27A9FC93F007734778D2BEA8A9533A1FF176E3"
+    },
+    {
+      "source": "train/datasets/bulk/rough_peel_objective_generic_refined_v1/rough_peel_bulk_weak_objective.npz",
+      "bytes": 19019639,
+      "states": 484471,
+      "sha256": "567C92B90DA111587CAC3965D8B602443AFE4E1F12FE1767D1E057D8FCA7DFD4"
+    },
+    {
+      "source": "train/datasets/cohesive/generated/rough_peel_bilinear_generic_refined_v1.npz",
+      "bytes": 277509270,
+      "rows": 9911036,
+      "damage_slices": 61,
+      "sha256": "A6672913F54D85506CA132C0CAE5660CA7756EBAEF479136F99EBDB111B44DBA"
+    }
+  ],
+  "verification": {
+    "python_files_compiled": 19,
+    "unit_tests_passed": 9,
+    "full_config_dry_run": true,
+    "reference_metrics_verified": true,
+    "clean_path_smoke": true,
+    "clean_path_total_seconds": 3.191,
+    "smoke_solver_wall_seconds": 0.11328049999428913,
+    "smoke_rebalance_applied": 1,
+    "smoke_rebalance_accepted": 1,
+    "smoke_max_rebalance_residual_N": 1.0088619879394089e-09,
+    "full_mesh_regeneration_matches_sha256": true,
+    "material_database_files_remaining_in_package": 0
+  }
+}

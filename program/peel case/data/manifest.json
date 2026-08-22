@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "case": "strict model-free double-Gaussian rough-interface peel, stable U7 window",
+  "seed": 20260727,
+  "distribution": "generator_only",
+  "release_asset_url": null,
+  "release_asset_note": "No generated material database is uploaded. Reviewers generate both profiles locally; the null URL is intentional.",
+  "profiles": {
+    "full": {
+      "included_in_git": false,
+      "generation_command": "python generate_datasets.py --profile full",
+      "scientific_use": "Reproduces the adopted 70-step U_y=7 mm calculation.",
+      "files": [
+        {
+          "path": "mesh/rough2g_c15-45_A5_W5_uniform_L60_a6_tp0p8_nx160.inp",
+          "bytes": 88583,
+          "sha256": "E14922F2B27BE9E36FBAF28A820F0B0C179CB7B52BCF57F9CAADAED5D430FC58",
+          "included_in_git": true
+        },
+        {
+          "path": "data/full/bulk/rough_peel_bulk_strong_objective.npz",
+          "bytes": 19018015,
+          "states": 484471,
+          "sha256": "41BFC683428EF962609FDF72EA27A9FC93F007734778D2BEA8A9533A1FF176E3",
+          "included_in_git": false
+        },
+        {
+          "path": "data/full/bulk/rough_peel_bulk_weak_objective.npz",
+          "bytes": 19019639,
+          "states": 484471,
+          "sha256": "567C92B90DA111587CAC3965D8B602443AFE4E1F12FE1767D1E057D8FCA7DFD4",
+          "included_in_git": false
+        },
+        {
+          "path": "data/full/cohesive/rough_peel_bilinear_generic_refined_v1.npz",
+          "bytes": 277509270,
+          "rows": 9911036,
+          "damage_slices": 61,
+          "sha256": "A6672913F54D85506CA132C0CAE5660CA7756EBAEF479136F99EBDB111B44DBA",
+          "included_in_git": false
+        }
+      ]
+    },
+    "smoke": {
+      "included_in_git": false,
+      "generation_command": "python mesh/generate_rough_peel_mesh.py --profile smoke --force && python generate_datasets.py --profile smoke --force",
+      "scientific_use": "Wiring test only; it is not a reduced scientific validation result.",
+      "files": [
+        {
+          "path": "mesh/rough2g_c15-45_A5_W5_uniform_L60_a6_tp0p8_nx8_smoke.inp",
+          "bytes": 4975,
+          "sha256": "4BDB466412A8C5B638CAB5C8523594716C026FFF6503D06EEBEFBFA640F3B3CE",
+          "included_in_git": true
+        },
+        {
+          "path": "data/smoke/bulk/rough_peel_bulk_strong_objective.npz",
+          "bytes": 37753,
+          "states": 1625,
+          "sha256": "CDB6013E538CAF45683625A0DA344E3E3D73CA3A1BDFBEC3D7AF596BF41CB363",
+          "included_in_git": false
+        },
+        {
+          "path": "data/smoke/bulk/rough_peel_bulk_weak_objective.npz",
+          "bytes": 37786,
+          "states": 1625,
+          "sha256": "5964108D96CFC76617BE3CC86A32927BDC6B8683A234B0192993E4526330493F",
+          "included_in_git": false
+        },
+        {
+          "path": "data/smoke/cohesive/rough_peel_bilinear_generic_refined_v1.npz",
+          "bytes": 479062,
+          "rows": 17100,
+          "damage_slices": 5,
+          "sha256": "E4D90FA2CC5402F7DA3CCEDF6F7BA738FCB2399278CC2A398B9EF80C80A07F9F",
+          "included_in_git": false
+        }
+      ]
+    }
+  }
+}

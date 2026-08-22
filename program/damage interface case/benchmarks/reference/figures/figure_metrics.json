@@ -1,0 +1,17 @@
+{
+  "database_convergence": {
+    "bulk_finest_force_nrmse": 0.0003228273747009,
+    "bulk_finest_damage_rmse": 0.0032219020713481,
+    "cohesive_finest_force_nrmse": 0.0233774571720567,
+    "cohesive_finest_damage_rmse": 0.0169138965492284
+  },
+  "query_benchmark": {
+    "fair_n_query": 64,
+    "production_n_query": 2048,
+    "kdtree_empirical_slope": 0.0968272986059495,
+    "exhaustive_empirical_slope": 0.9757335114142109,
+    "maximum_measured_speedup": 2148.530570478383,
+    "largest_database_size": 2498589,
+    "all_nearest_indices_identical": true
+  }
+}

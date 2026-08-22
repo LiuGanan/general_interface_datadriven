@@ -1,0 +1,20 @@
+{
+  "config": "configs/alpha_05_general.json",
+  "database_source": "generated",
+  "database_files_bundled": false,
+  "bulk": {
+    "shape": [814097, 8],
+    "rule": "31^4 Cartesian candidates filtered by det(F)>0"
+  },
+  "membrane": {
+    "shape": [6561, 4],
+    "rule": "(80+1)*(80+1); legacy generator has no appended identity row"
+  },
+  "cohesive": {
+    "shape": [18711463, 5],
+    "history_slices": 301,
+    "base_points_per_slice": 61902,
+    "zero_damage_points": 140863,
+    "rule": "zero_damage_points + 300*base_points_per_slice"
+  }
+}

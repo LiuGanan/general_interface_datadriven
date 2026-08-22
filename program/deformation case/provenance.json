@@ -1,0 +1,225 @@
+{
+  "created": "2026-08-22",
+  "unique_source_root": "D:/HNU2025-2027/datadriven/Data_Driven_mainfold_matlab/26-7-23-python-KDtree",
+  "scope": "manuscript Figs. 3-5 deformation package",
+  "material_database_policy": "generated in memory by KDdd/projectors.py; no NPZ, NPY, or TXT material database is shipped",
+  "global_portable_edits": [
+    "all operational paths resolve inside this package",
+    "full configs preserve numerical parameters but disable the historical broad export tree",
+    "run_case.py writes compact raw interface and convergence CSVs",
+    "raw and display coordinate tracks remain separate and numerical assertions use raw only"
+  ],
+  "files": [
+    {
+      "package_path": "KDdd/__init__.py",
+      "package_sha256": "0842108b39a4ecfe1b5d552d915b9677ff74dd7896235c3ff016c5fe85fe8f09",
+      "source_path": "KDdd/__init__.py",
+      "source_sha256": "0842108b39a4ecfe1b5d552d915b9677ff74dd7896235c3ff016c5fe85fe8f09",
+      "portable_edits": []
+    },
+    {
+      "package_path": "KDdd/config.py",
+      "package_sha256": "0084c2ebcb495f7b87367c865ab4fcf18fa7274580d3d8d473602582a35c7331",
+      "source_path": "KDdd/config.py",
+      "source_sha256": "0084c2ebcb495f7b87367c865ab4fcf18fa7274580d3d8d473602582a35c7331",
+      "portable_edits": []
+    },
+    {
+      "package_path": "KDdd/mesh.py",
+      "package_sha256": "d8e9de94727a31b0e2020727d32ccb8a68cfd7f2777af19e5966e4826881f562",
+      "source_path": "KDdd/mesh.py",
+      "source_sha256": "d8e9de94727a31b0e2020727d32ccb8a68cfd7f2777af19e5966e4826881f562",
+      "portable_edits": []
+    },
+    {
+      "package_path": "KDdd/fe.py",
+      "package_sha256": "3815f73cb3f35b49314f969d87c8b80608c8ceb3098ab4fda89d260f6b6b7776",
+      "source_path": "KDdd/fe.py",
+      "source_sha256": "3815f73cb3f35b49314f969d87c8b80608c8ceb3098ab4fda89d260f6b6b7776",
+      "portable_edits": []
+    },
+    {
+      "package_path": "KDdd/projectors.py",
+      "package_sha256": "72e60e536404abdb428364f580f1ab75b1525f130f487aa529bb9f1725527a7a",
+      "source_path": "KDdd/projectors.py",
+      "source_sha256": "72e60e536404abdb428364f580f1ab75b1525f130f487aa529bb9f1725527a7a",
+      "portable_edits": []
+    },
+    {
+      "package_path": "KDdd/rebalance.py",
+      "package_sha256": "84fe4cc7bce78588c67b8c9c0f2c9de27de1ef97cd837a611469475a6f09432a",
+      "source_path": "KDdd/rebalance.py",
+      "source_sha256": "84fe4cc7bce78588c67b8c9c0f2c9de27de1ef97cd837a611469475a6f09432a",
+      "portable_edits": []
+    },
+    {
+      "package_path": "KDdd/solver.py",
+      "package_sha256": "a2b40c92a4c6f3f0da9d98a4999920731961ff9dc346696f6352b888024062d4",
+      "source_path": "KDdd/solver.py",
+      "source_sha256": "a2b40c92a4c6f3f0da9d98a4999920731961ff9dc346696f6352b888024062d4",
+      "portable_edits": []
+    },
+    {
+      "package_path": "inputs/Job-2.inp",
+      "package_sha256": "d4090916c78088c69876bd53d148e3ccbc8b47304db3e2df7244e614f5ca6bc7",
+      "source_path": "ABAQUS_FILE/0601/Job-2.inp",
+      "source_sha256": "d4090916c78088c69876bd53d148e3ccbc8b47304db3e2df7244e614f5ca6bc7",
+      "portable_edits": []
+    },
+    {
+      "package_path": "inputs/Job-3.inp",
+      "package_sha256": "eabccb9e8bf3651e045d900ad103729b70472d6ab46a7bf13b87cd607624023e",
+      "source_path": "ABAQUS_FILE/0601/Job-3.inp",
+      "source_sha256": "eabccb9e8bf3651e045d900ad103729b70472d6ab46a7bf13b87cd607624023e",
+      "portable_edits": []
+    },
+    {
+      "package_path": "inputs/a.f",
+      "package_sha256": "e2a04f3c1ca1793ad889f2a40701e4aef420d1c151df4b86db81095bbc4b6200",
+      "source_path": "ABAQUS_FILE/0601/a.f",
+      "source_sha256": "e2a04f3c1ca1793ad889f2a40701e4aef420d1c151df4b86db81095bbc4b6200",
+      "portable_edits": []
+    },
+    {
+      "package_path": "configs/forward_alpha02.json",
+      "package_sha256": "cbca24ea0d7b30313c828cd84e872c08fc62f3601b1a353bf3114f641d9ef4d0",
+      "source_path": "VSabaqus/params_job2_alpha02_reference_effect_shrink2_0605.json",
+      "source_sha256": "dee9e9b6814549d1ba7e119eea183f36cac5d6848022ddaeed836291349644ca",
+      "portable_edits": ["resolved against the pure-KDTree base", "source_root=..", "filename=inputs/Job-2", "reference paths removed", "show_progress=false", "write_outputs=false; compact writer used"]
+    },
+    {
+      "package_path": "configs/forward_alpha05.json",
+      "package_sha256": "48a8675bda7ca6482569425d43e62a259ea3188585dc95b4dde1e263d75b190b",
+      "source_path": "VSabaqus/params_job2_alpha05_outward_soft_b30_0605.json",
+      "source_sha256": "246f8bc65de08714713d0b1e2e2d4a28a764f0e6652beefc6c4edf7081bfa405",
+      "portable_edits": ["resolved against the pure-KDTree base", "source_root=..", "filename=inputs/Job-2", "reference paths removed", "show_progress=false", "write_outputs=false; compact writer used"]
+    },
+    {
+      "package_path": "configs/forward_alpha08.json",
+      "package_sha256": "1b8ac2975f804ca8717ccd61de4c5dc7e2372ce1e15e422470aec628d44a1ec8",
+      "source_path": "VSabaqus/params_job2_alpha08_bumpfree_b25_0604.json",
+      "source_sha256": "17444b6b3ff6128c0d594a2c902d9c5b9953cbb0ab353e3aa8e723c4fa29372f",
+      "portable_edits": ["resolved against the pure-KDTree base", "source_root=..", "filename=inputs/Job-2", "reference paths removed", "show_progress=false", "write_outputs=false; compact writer used"]
+    },
+    {
+      "package_path": "configs/reverse_alpha02.json",
+      "package_sha256": "fd46574bbb1ffda15ef43b452056d4340d210ca95e94a1678d0c98279bff38b1",
+      "source_path": "outputs/job2_reverse_gradient_ordered_alpha/ddcm/resolved_parameters/reverse_fixed_a02.json",
+      "source_sha256": "ed071e3cb1475459d01094940f8c4f4105af6a9daae211bc78a65475b7434bdd",
+      "portable_edits": ["source_root=..", "filename=inputs/Job-2", "reference paths removed", "show_progress=false", "write_outputs=false; compact writer used"]
+    },
+    {
+      "package_path": "configs/reverse_alpha05.json",
+      "package_sha256": "143d2be5e2eea7d1879b5996477cd67760b0f3087d6f496f7d88a6806ea0f787",
+      "source_path": "VSabaqus/params_job2_reverse_gradient_opening_a05_k82_n96.json",
+      "source_sha256": "7485fd4c3fda06a599637c7c08c1417dbaf0e8f08154383a9b945ea9ba1d4616",
+      "portable_edits": ["resolved against the pure-KDTree base", "source_root=..", "filename=inputs/Job-2", "reference paths removed", "show_progress=false", "write_outputs=false; compact writer used"]
+    },
+    {
+      "package_path": "configs/reverse_alpha08.json",
+      "package_sha256": "e619d898a0c5eb591e398cfa93d23493f0a92bde7c48d26717e16b99a630c5ba",
+      "source_path": "VSabaqus/params_job2_reverse_gradient_opening_a08_k79_n51.json",
+      "source_sha256": "c4ee2f03b1a6f1df37dc176dcc56c55af3a2242ee616d8cc01a49dcf5854ffa6",
+      "portable_edits": ["resolved against the pure-KDTree base", "source_root=..", "filename=inputs/Job-2", "reference paths removed", "show_progress=false", "write_outputs=false; compact writer used"]
+    },
+    {
+      "package_path": "run_case.py",
+      "package_sha256": "780fc081b527d493f4bbf155a32ce27b9369b116502227764e0122a6d04c0470",
+      "source_path": "VSabaqus/run_pure_dd.py",
+      "source_sha256": "3b4386ab03267e220852a802a9f845f191d45f6a5d794ff146e092ea7a227425",
+      "portable_edits": ["single portable entry", "dry-run and database-count audit", "compact raw interface/convergence writer"]
+    },
+    {
+      "package_path": "generate_datasets.py",
+      "package_sha256": "ab085906d29ee880b16a82b01dac592c02e66d0822243e52f55b70512b8b2c5e",
+      "source_path": "KDdd/projectors.py",
+      "source_sha256": "72e60e536404abdb428364f580f1ab75b1525f130f487aa529bb9f1725527a7a",
+      "portable_edits": ["new CLI wrapper around ProjectorManager", "no material-database serialization"]
+    },
+    {
+      "package_path": "plots/plot_fig4.py",
+      "package_sha256": "a08213208a7263390a1c1b286e29d1c2db1bc98bbbed84618cbd27886ff02919",
+      "source_path": "tools_common/plot_job2_forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.py",
+      "source_sha256": "04ae36c8ae0be74c4dc09f02be5c6f86009c40ba3e48817df430ea1a43e2ce2b",
+      "portable_edits": ["portable paths", "accept outputs/runs raw inputs", "retain raw and display columns"]
+    },
+    {
+      "package_path": "plots/plot_fig5_raw.py",
+      "package_sha256": "095fa1a7d85623641b5c91c1c27c388352b1ed64d8d9ddf2f70f12ef51bc15a9",
+      "source_path": "tools_common/plot_job2_reverse_gradient_opening_calibrated_raw.py",
+      "source_sha256": "2fd2d8a8655ba921f6c8047342c348276c4d99f17650a6e189e44c59e0605ecb",
+      "portable_edits": ["self-contained raw plot", "required geometry helpers inlined", "archived/runs input tracks"]
+    },
+    {
+      "package_path": "plots/plot_fig5_display.py",
+      "package_sha256": "eb8d1a330a20eefc14a9b59e24f4af1cce92042da56398926168e2175b94ad9b",
+      "source_path": "tools_common/plot_job2_reverse_gradient_opening_endpoint_aligned_times_new_roman_24pt_reference_spacing.py",
+      "source_sha256": "3dec24ed1ed7c7828b115560b580f30b38ae2df68decda172fb9065a6a2b101e",
+      "portable_edits": ["portable paths", "intersection helper and alpha constants inlined", "legacy imports removed"]
+    },
+    {
+      "package_path": "reference/extract_abaqus_history.py",
+      "package_sha256": "611412c3fdfa27dcf42faaeb4d2e7c1db8070902b6754ff8a419c2cd7ab3b5d0",
+      "source_path": "tools_common/extract_job2_abaqus_history.py",
+      "source_sha256": "611412c3fdfa27dcf42faaeb4d2e7c1db8070902b6754ff8a419c2cd7ab3b5d0",
+      "portable_edits": ["renamed only"]
+    },
+    {
+      "package_path": "reference/generate_references.py",
+      "package_sha256": "fde6c0f31cac4f1e6f9eca8cde60af9c80b19e8c87d8fa88e2a3bdb491b08c3b",
+      "source_path": "tools_common/run_job2_gradient_references.py",
+      "source_sha256": "514b45b8e321eb6846770ef0c4425523bc65d31e91436cf60a3b3f8cff52f0e6",
+      "portable_edits": ["portable paths", "forward/reverse prepare and regeneration", "local SHA256 manifest"]
+    },
+    {
+      "package_path": "reference/abaqus_interface_job3_outer.csv",
+      "package_sha256": "a043719af40416669e9c8a7768cde600fe0871972c862acbda0fd3be8426478b",
+      "source_path": "VSabaqus/reference/abaqus_interface_job3_outer.csv",
+      "source_sha256": "a043719af40416669e9c8a7768cde600fe0871972c862acbda0fd3be8426478b",
+      "portable_edits": []
+    },
+    {
+      "package_path": "reference/golden/reverse/finite_thickness_history.csv",
+      "package_sha256": "df3f477b720bbc658f9809086144d5f1493217d2eb37e91c9239ce053c2f2c1c",
+      "source_path": "outputs/job2_alpha_identification/abaqus/reverse/finite_thickness_history.csv",
+      "source_sha256": "df3f477b720bbc658f9809086144d5f1493217d2eb37e91c9239ce053c2f2c1c",
+      "portable_edits": []
+    },
+    {
+      "package_path": "reference/golden/reverse/finite_thickness_reaction.csv",
+      "package_sha256": "95d5889948f3c08dca24b5439044c30aad4dcb3f2026987c5ec28c0b228875be",
+      "source_path": "outputs/job2_alpha_identification/abaqus/reverse/finite_thickness_reaction.csv",
+      "source_sha256": "95d5889948f3c08dca24b5439044c30aad4dcb3f2026987c5ec28c0b228875be",
+      "portable_edits": []
+    },
+    {
+      "package_path": "reference/golden/reverse/extraction_metadata.json",
+      "package_sha256": "53f19fabca8eec74b06188279366e5d9f684872005f473b86234f7a1f2a91d16",
+      "source_path": "outputs/job2_alpha_identification/abaqus/reverse/extraction_metadata.json",
+      "source_sha256": "53f19fabca8eec74b06188279366e5d9f684872005f473b86234f7a1f2a91d16",
+      "portable_edits": []
+    }
+  ],
+  "artifact_groups": [
+    {
+      "package_path": "data/fig4",
+      "source_path": "26-6-5/originalstyle_requested_layout_redblue",
+      "content": "forward raw solver coordinates, y-span display coordinates, finite-interphase display coordinates, metrics, golden plot data, and explicit transform manifests"
+    },
+    {
+      "package_path": "data/fig5/raw",
+      "source_path": "outputs/job2_reverse_gradient_opening_calibration/figures_selected_raw and result_compare/deformation",
+      "content": "three selected final raw interfaces, raw golden source/metrics, and portable run-input registry"
+    },
+    {
+      "package_path": "data/fig5/convergence",
+      "source_path": "result_compare/stress/<selected-case>/projected_pair",
+      "content": "archived nonzero-step convergence histories"
+    },
+    {
+      "package_path": "data/fig5/display",
+      "source_path": "outputs/job2_reverse_gradient_opening_calibration/figures_endpoint_aligned_times_new_roman_12pt and figures_endpoint_aligned_tnr_24pt_compact",
+      "content": "display-only endpoint transforms and golden coordinates"
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "display_only": true,
+  "display_is_not_for_quantitative_measurement": true,
+  "raw_source_sha256_before": "2a81ad5eb5df1f5d12462f24d9cce6e0c85cb2d99337f3455886e6b8399bca88",
+  "raw_source_sha256_after": "2a81ad5eb5df1f5d12462f24d9cce6e0c85cb2d99337f3455886e6b8399bca88",
+  "raw_source_unchanged": true,
+  "source_row_count": 3072,
+  "raw_curve_group_count": 12,
+  "panel_method_transform_count": 6,
+  "specified_12pt_source_data": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_times_new_roman_12pt\\reverse_gradient_opening_endpoint_aligned_times_new_roman_12pt_source_data.csv",
+  "specified_12pt_transform_manifest": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\outputs\\job2_reverse_gradient_opening_calibration\\figures_endpoint_aligned_times_new_roman_12pt\\reverse_gradient_opening_endpoint_aligned_times_new_roman_12pt_transform_manifest.csv",
+  "maximum_coordinate_difference_from_specified_12pt_figure": 8.881784197001252e-16,
+  "specified_12pt_roundtrip_tolerance": 1e-12,
+  "curve_coordinates_identical_to_specified_12pt_figure": true,
+  "maximum_transform_difference_from_specified_12pt_figure": 1.1102230246251565e-16,
+  "endpoint_transform_identical_to_specified_12pt_figure": true,
+  "endpoint_targets": [
+    {
+      "alpha": 0.2,
+      "target_mean_bottom_y": -4.999740830186056,
+      "target_mean_top_y": 4.482410341501236
+    },
+    {
+      "alpha": 0.5,
+      "target_mean_bottom_y": -4.999740830186056,
+      "target_mean_top_y": 4.482410341501236
+    },
+    {
+      "alpha": 0.8,
+      "target_mean_bottom_y": -4.999740830186056,
+      "target_mean_top_y": 4.482410341501236
+    }
+  ],
+  "maximum_absolute_endpoint_residual": 4.847915261141367e-05,
+  "endpoint_tolerance": 0.0001,
+  "all_endpoints_aligned": true,
+  "maximum_absolute_x_shift": 0.0,
+  "x_coordinates_unchanged": true,
+  "maximum_absolute_y_display_shift": 0.40865786480624333,
+  "all_y_scales_positive": true,
+  "same_transform_used_for_left_and_right_in_each_method": true,
+  "display_curve_intersections": [
+    {
+      "alpha": 0.2,
+      "Method": "Abaqus interphase",
+      "display_curve_intersection_count": 0
+    },
+    {
+      "alpha": 0.2,
+      "Method": "DDCM interface",
+      "display_curve_intersection_count": 0
+    },
+    {
+      "alpha": 0.5,
+      "Method": "Abaqus interphase",
+      "display_curve_intersection_count": 0
+    },
+    {
+      "alpha": 0.5,
+      "Method": "DDCM interface",
+      "display_curve_intersection_count": 0
+    },
+    {
+      "alpha": 0.8,
+      "Method": "Abaqus interphase",
+      "display_curve_intersection_count": 0
+    },
+    {
+      "alpha": 0.8,
+      "Method": "DDCM interface",
+      "display_curve_intersection_count": 0
+    }
+  ],
+  "all_display_curve_intersection_counts_zero": true,
+  "svg_text_remains_editable": true,
+  "svg_uses_times_new_roman": true,
+  "svg_contains_reference_curve_colors": true,
+  "svg_contains_all_panel_labels": true,
+  "pdf_uses_times_new_roman_regular_italic_and_bold": true,
+  "pdf_contains_embedded_font_stream": true,
+  "all_declared_text_sizes_are_24_pt": true,
+  "all_actual_text_sizes_are_24_pt": true,
+  "actual_text_sizes_pt": [
+    24.0
+  ],
+  "panel_labels": [
+    "(a)",
+    "(b)",
+    "(c)"
+  ],
+  "panel_label_coordinate_system": "figure",
+  "panel_label_anchor_positions": [
+    {
+      "x": 0.020676880222841223,
+      "y": 0.9786592736637412
+    },
+    {
+      "x": 0.36156128133704735,
+      "y": 0.9786592736637412
+    },
+    {
+      "x": 0.7024456824512536,
+      "y": 0.9786592736637412
+    }
+  ],
+  "panel_label_top_pixels": [
+    1524.3596846586431,
+    1524.3596846586431,
+    1524.3596846586431
+  ],
+  "panel_label_left_offsets_pixels": [
+    93.17857938718663,
+    93.1785793871868,
+    93.1785793871868
+  ],
+  "panel_label_y_spread_pixels": 0.0,
+  "panel_label_left_offset_spread_pixels": 1.7053025658242404e-13,
+  "panel_label_positions_are_locked": true,
+  "legend_coordinate_system": "axes",
+  "legend_target_center_axes": [
+    0.68,
+    0.53
+  ],
+  "legend_relative_boxes": [
+    {
+      "left": 0.37634920186505016,
+      "right": 0.9836507981349499,
+      "bottom": 0.43804395828220166,
+      "top": 0.6219560417177986,
+      "center_x": 0.68,
+      "center_y": 0.53
+    },
+    {
+      "left": 0.37634920186505055,
+      "right": 0.9836507981349499,
+      "bottom": 0.4380439582822016,
+      "top": 0.6219560417177985,
+      "center_x": 0.6800000000000002,
+      "center_y": 0.53
+    },
+    {
+      "left": 0.3763492018650502,
+      "right": 0.9836507981349498,
+      "bottom": 0.43804395828220166,
+      "top": 0.6219560417177986,
+      "center_x": 0.68,
+      "center_y": 0.53
+    }
+  ],
+  "legend_center_x_spread": 1.1102230246251565e-16,
+  "legend_center_y_spread": 0.0,
+  "legend_boundary_spread": 3.885780586188048e-16,
+  "legend_target_center_error": 1.1102230246251565e-16,
+  "legend_positions_are_locked": true,
+  "legend_boxes_are_inside_axes": true,
+  "panel_titles": [
+    "$\\alpha=0.2,\\ K_t/K_n=82/213$",
+    "$\\alpha=0.5,\\ K_t/K_n=82/96$",
+    "$\\alpha=0.8,\\ K_t/K_n=79/51$"
+  ],
+  "titles_only_keep_alpha_and_Kt_over_Kn": true,
+  "background_grid_removed": true,
+  "figure_size_inch": [
+    16.09,
+    7.08
+  ],
+  "figure_margins": {
+    "left": 0.047,
+    "right": 0.992,
+    "bottom": 0.117,
+    "top": 0.908,
+    "wspace": 0.295
+  },
+  "normalized_axes_boxes": [
+    {
+      "left": 0.04701062447018932,
+      "right": 0.31030132632717333,
+      "bottom": 0.11749502810781104,
+      "top": 0.9078999622582775
+    },
+    {
+      "left": 0.3879720833749836,
+      "right": 0.6512627852319677,
+      "bottom": 0.11749502810781093,
+      "top": 0.9078999622582776
+    },
+    {
+      "left": 0.728933542279778,
+      "right": 0.9922242441367619,
+      "bottom": 0.11749502810781104,
+      "top": 0.9078999622582775
+    }
+  ],
+  "inter_axes_gap_to_axes_width_ratios": [
+    0.29500000000000004,
+    0.295
+  ],
+  "reference_spacing_match": true,
+  "adjacent_title_overlaps": [
+    false,
+    false
+  ],
+  "panel_label_title_overlaps": [
+    false,
+    false,
+    false
+  ],
+  "no_title_or_panel_label_overlap": true,
+  "visual_style": {
+    "font_family": "serif",
+    "font_fallbacks": [
+      "Times New Roman",
+      "Times",
+      "Liberation Serif",
+      "DejaVu Serif",
+      "serif"
+    ],
+    "mathtext_fontset": "custom Times New Roman",
+    "base_font_size_pt": 24.0,
+    "title_font_size_pt": 24.0,
+    "legend_font_size_pt": 24.0,
+    "interphase": {
+      "color": "#d62728",
+      "line_width_pt": 1.8,
+      "marker": "square",
+      "marker_size_pt": 2.8,
+      "mark_every": 3,
+      "alpha": 0.82
+    },
+    "interface": {
+      "color": "#1f77b4",
+      "line_width_pt": 1.25,
+      "marker": "circle",
+      "marker_size_pt": 3.0,
+      "mark_every": 3,
+      "alpha": 0.9
+    }
+  },
+  "raw_coordinate_opening_factors": {
+    "0.5": {
+      "mean_jump_norm_factor": 1.4684066412001804,
+      "mean_normal_gap_factor": 1.356442575118231,
+      "calibrated_case": "revopen_a05_k82_n96_r3"
+    },
+    "0.8": {
+      "mean_jump_norm_factor": 2.0413555684459173,
+      "mean_normal_gap_factor": 2.0327801106048526,
+      "calibrated_case": "revopen_a08_k79_n51_r6"
+    }
+  }
+}

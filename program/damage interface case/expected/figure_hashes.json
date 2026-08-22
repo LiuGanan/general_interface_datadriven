@@ -1,0 +1,11 @@
+{
+  "hash_algorithm": "SHA-256",
+  "scope": "Final manuscript PNG snapshots; plotted source CSVs are under benchmarks/reference/figures.",
+  "figures": {
+    "benchmarks/reference/figures/Figure4.png": "467528691e3ea727a0ed8df115c85c05545514febc5d57def13e47d8156a4528",
+    "benchmarks/reference/figures/Figure5_1.png": "e9f5fe9eb8a7998f125bd6bd55c36cc1ee8a2a251eb8fdb1dd6946e47315fc0d",
+    "benchmarks/reference/figures/Figure5_2.png": "5c2e31164a73b241e749b8f2f7e68bb037354814ea7b5a97fefcc3735720ed63",
+    "benchmarks/reference/figures/Figure6.png": "303bfbb20776199ddb3c92e7c46c62dd185beb89621ce57e36f888e29d6597ae"
+  },
+  "note": "Figure5_2 is the final manuscript snapshot. A fresh rerender can differ at the pixel level because of font/rendering environment; validate source CSVs and metrics separately."
+}

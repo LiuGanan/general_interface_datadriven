@@ -1,0 +1,66 @@
+{
+  "date": "2026-08-22",
+  "status": "passed",
+  "environment": {
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.7"
+  },
+  "checks": {
+    "python_ast_files": 15,
+    "plot_and_cli_help": "passed for run_case, generate_datasets, three plot programs, and Abaqus reference generator",
+    "six_full_config_dry_runs": {
+      "status": "passed",
+      "combined_wall_time_s": 6.6
+    },
+    "smoke_database_build": {
+      "status": "passed",
+      "expected": {"bulk": 539, "membrane": 50, "cohesive": 100},
+      "actual": {"bulk": 539, "membrane": 50, "cohesive": 100}
+    },
+    "one_step_smoke_solve": {
+      "status": "passed",
+      "converged_step_count": 1,
+      "step_count": 1,
+      "solver_wall_time_s": 0.09974680002778769,
+      "elapsed_wall_time_s": 1.279040099994745
+    },
+    "compact_raw_writer": {
+      "status": "passed",
+      "interface_row_count": 222,
+      "files_checked": ["final_interface_raw.csv", "convergence_raw.csv", "run_summary.json"],
+      "temporary_test_outputs_removed": true
+    },
+    "job2_node_accounting": {
+      "node_cards": 9193,
+      "unreferenced_nodes": 801,
+      "pressure_only_nodes": 111,
+      "solver_displacement_nodes": 8281
+    },
+    "fig4_raw_display_affine_regression": {
+      "status": "passed",
+      "maximum_residual": 1.7763568394002505e-15,
+      "numerical_track": "raw only"
+    },
+    "fig5_raw_display_rebuild": {
+      "status": "passed",
+      "maximum_coordinate_difference_from_golden": 8.881784197001252e-16,
+      "maximum_display_only_y_shift": 0.40865786480624333,
+      "numerical_track": "raw only"
+    },
+    "reverse_alpha02_convergence_regression": {
+      "converged_step_count": 6,
+      "step_count": 12,
+      "all_steps_converged": false,
+      "final_step_converged": true
+    },
+    "abaqus_gradient_prepare_logic": "passed",
+    "provenance_sha256_entries": 27,
+    "binary_material_database_files_shipped": 0
+  },
+  "not_run": [
+    "six full numerical cases were not recomputed because archived full-case timings range from about 63 s to 228 s",
+    "Abaqus was not invoked; reference preparation logic and packaged CSVs were checked"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "core_conclusion": "Across the same three controlled S-interface meshes, KDDD reduces per-iteration solver-loop cost by approximately 5.7e3-6.7e3 relative to the archived legacy MATLAB brute-force implementation.",
+  "claim_boundary": "The MATLAB runs reached the 99-iteration recording cap without convergence, so total solver-loop speedups combine iteration-cost and iteration-count differences. Per-iteration speedup is the primary algorithmic evidence. This mesh family is not the full Job-2/Job-3 physical-validation model.",
+  "sources": {
+    "kddd": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\python_mesh_efficiency_summary.csv",
+    "matlab": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\matlab_pure_bruteforce_summary.csv",
+    "abaqus": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-5-18-python-KDtree\\result_compare\\experiments\\mesh_efficiency_sweep\\abaqus_cyclic_solver_observed.csv"
+  },
+  "outputs": {
+    "svg": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus.svg",
+    "pdf": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus.pdf",
+    "png": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus.png",
+    "tiff": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus.tiff",
+    "source_csv": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus_source.csv",
+    "speedup_csv": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\mesh_efficiency_kddd_matlab_abaqus\\mesh_efficiency_kddd_matlab_abaqus_speedup.csv"
+  }
+}

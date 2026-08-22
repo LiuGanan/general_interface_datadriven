@@ -1,0 +1,43 @@
+{
+  "design": "same Python process, exact k=1, workers=1, build excluded",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26100-SP0",
+  "processor": "Intel64 Family 6 Model 151 Stepping 5, GenuineIntel",
+  "numpy": "2.3.3",
+  "scipy": "1.16.2",
+  "seed": 20260720,
+  "fair_n_query": 64,
+  "fair_warmups": 1,
+  "fair_repeats": 5,
+  "production_n_query": 2048,
+  "production_warmups": 1,
+  "production_repeats": 5,
+  "block_rows": 16384,
+  "leafsize": 32,
+  "threadpool_limits": 1,
+  "threadpool_info": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 12,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\site-packages\\numpy.libs\\libscipy_openblas64_-860d95b1c38e637ce4509f5fa24fbf2a.dll",
+      "version": "0.3.30",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 12,
+      "prefix": "libscipy_openblas",
+      "filepath": "C:\\Python313\\Lib\\site-packages\\scipy.libs\\libscipy_openblas-48c358d105077551cc9cc3ba79387ed5.dll",
+      "version": "0.3.29.dev",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "timing_scope": "query transform, search, index lookup; database build excluded",
+  "database": "project neo_hookean_abaqus bulk states [F11,F12,F21,F22,P11,P12,P21,P22]",
+  "query_distribution": "identical across N_D; analytic neo_hookean_abaqus states with F11,F22~U(0.75,1.25), F12,F21~U(-0.25,0.25)"
+}

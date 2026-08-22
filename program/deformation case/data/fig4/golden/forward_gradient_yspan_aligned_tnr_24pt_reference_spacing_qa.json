@@ -1,0 +1,190 @@
+{
+  "source_directory": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue",
+  "coordinate_basis": "Archived positive-gradient y-span-aligned display coordinates used by the initial three-panel figure. No coordinate transform was added in this redraw.",
+  "display_coordinates_are_not_raw_solver_coordinates": true,
+  "source_files": [
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\summary_selected_raw_solver_metrics.csv",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.2.csv",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.2.csv",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.5.csv",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.5.csv",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.8.csv",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.8.csv"
+  ],
+  "source_sha256_before": {
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\summary_selected_raw_solver_metrics.csv": "d8cfef1031eed79f178decd80a5a03997c9aa2f6ea3e3e2003bf84b39f4c3e6d",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.2.csv": "52775c5c8bb0c37a3e94de34795160fe6f26f8f1aa681c06b20f72393cefa248",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.2.csv": "5d058f14ce8df9b5447f52402c968b116751df6b207c07ab13bb1fdee9b646f7",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.5.csv": "52775c5c8bb0c37a3e94de34795160fe6f26f8f1aa681c06b20f72393cefa248",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.5.csv": "b26c588b833d622c0967e8e85e0e30a99984de550bf3e402741a45264f26c355",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.8.csv": "52775c5c8bb0c37a3e94de34795160fe6f26f8f1aa681c06b20f72393cefa248",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.8.csv": "2573ed9cf0e9f35f0d4eea95e67bfb91860d390a54ecbe1e47a41c00bbb450eb"
+  },
+  "source_sha256_after": {
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\summary_selected_raw_solver_metrics.csv": "d8cfef1031eed79f178decd80a5a03997c9aa2f6ea3e3e2003bf84b39f4c3e6d",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.2.csv": "52775c5c8bb0c37a3e94de34795160fe6f26f8f1aa681c06b20f72393cefa248",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.2.csv": "5d058f14ce8df9b5447f52402c968b116751df6b207c07ab13bb1fdee9b646f7",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.5.csv": "52775c5c8bb0c37a3e94de34795160fe6f26f8f1aa681c06b20f72393cefa248",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.5.csv": "b26c588b833d622c0967e8e85e0e30a99984de550bf3e402741a45264f26c355",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interphase_adjusted_data\\interphase_adjusted_alpha_0.8.csv": "52775c5c8bb0c37a3e94de34795160fe6f26f8f1aa681c06b20f72393cefa248",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\interface_yspan_aligned_display_data\\interface_yspan_aligned_alpha_0.8.csv": "2573ed9cf0e9f35f0d4eea95e67bfb91860d390a54ecbe1e47a41c00bbb450eb"
+  },
+  "source_files_unchanged": true,
+  "source_row_count": 3072,
+  "curve_group_count": 12,
+  "maximum_line_coordinate_difference_from_source": 0.0,
+  "plotted_curve_coordinates_identical_to_source": true,
+  "maximum_coordinate_change_after_csv_roundtrip": 4.440892098500626e-16,
+  "csv_roundtrip_coordinate_tolerance": 1e-12,
+  "source_csv_preserves_curve_coordinates": true,
+  "font_family": "Times New Roman",
+  "declared_font_sizes_pt": {
+    "base": 24.0,
+    "title": 24.0,
+    "legend": 24.0,
+    "panel_label": 24.0
+  },
+  "all_declared_text_sizes_are_24_pt": true,
+  "figure_size_inch": [
+    16.09,
+    7.08
+  ],
+  "figure_margins": {
+    "left": 0.047,
+    "right": 0.992,
+    "bottom": 0.117,
+    "top": 0.908,
+    "wspace": 0.295
+  },
+  "axis_limits": {
+    "x": [
+      -2.45,
+      5.5
+    ],
+    "y": [
+      -5.35,
+      5.15
+    ]
+  },
+  "panel_labels": [
+    "(a)",
+    "(b)",
+    "(c)"
+  ],
+  "svg_text_remains_editable": true,
+  "svg_uses_times_new_roman": true,
+  "svg_contains_reference_curve_colors": true,
+  "svg_contains_all_panel_labels": true,
+  "pdf_uses_times_new_roman_regular_italic_and_bold": true,
+  "pdf_contains_embedded_font_stream": true,
+  "layout": {
+    "legend_coordinate_system": "axes",
+    "legend_target_center_axes": [
+      0.68,
+      0.53
+    ],
+    "legend_relative_boxes": [
+      {
+        "left": 0.37634920186505016,
+        "right": 0.9836507981349499,
+        "bottom": 0.43804395828220166,
+        "top": 0.6219560417177986,
+        "center_x": 0.68,
+        "center_y": 0.53
+      },
+      {
+        "left": 0.37634920186505055,
+        "right": 0.9836507981349499,
+        "bottom": 0.4380439582822016,
+        "top": 0.6219560417177985,
+        "center_x": 0.6800000000000002,
+        "center_y": 0.53
+      },
+      {
+        "left": 0.3763492018650502,
+        "right": 0.9836507981349498,
+        "bottom": 0.43804395828220166,
+        "top": 0.6219560417177986,
+        "center_x": 0.68,
+        "center_y": 0.53
+      }
+    ],
+    "legend_center_x_spread": 1.1102230246251565e-16,
+    "legend_center_y_spread": 0.0,
+    "legend_boundary_spread": 3.885780586188048e-16,
+    "legend_target_center_error": 1.1102230246251565e-16,
+    "legend_positions_are_locked": true,
+    "legend_boxes_are_inside_axes": true,
+    "panel_label_coordinate_system": "figure",
+    "panel_label_top_pixels": [
+      1524.3596846586431,
+      1524.3596846586431,
+      1524.3596846586431
+    ],
+    "panel_label_left_offsets_pixels": [
+      93.17857938718663,
+      93.1785793871868,
+      93.1785793871868
+    ],
+    "panel_label_y_spread_pixels": 0.0,
+    "panel_label_left_offset_spread_pixels": 1.7053025658242404e-13,
+    "panel_label_positions_are_locked": true,
+    "panel_titles": [
+      "$\\alpha=0.2,\\ K_t/K_n=60/140$",
+      "$\\alpha=0.5,\\ K_t/K_n=520/825$",
+      "$\\alpha=0.8,\\ K_t/K_n=520/825$"
+    ],
+    "expected_panel_titles": [
+      "$\\alpha=0.2,\\ K_t/K_n=60/140$",
+      "$\\alpha=0.5,\\ K_t/K_n=520/825$",
+      "$\\alpha=0.8,\\ K_t/K_n=520/825$"
+    ],
+    "titles_only_keep_alpha_and_Kt_over_Kn": true,
+    "background_grid_removed": true,
+    "actual_text_sizes_pt": [
+      24.0
+    ],
+    "all_actual_text_sizes_are_24_pt": true,
+    "inter_axes_gap_to_axes_width_ratios": [
+      0.29500000000000004,
+      0.295
+    ],
+    "reference_spacing_match": true,
+    "normalized_axes_boxes": [
+      {
+        "left": 0.04701062447018932,
+        "right": 0.31030132632717333,
+        "bottom": 0.11749502810781104,
+        "top": 0.9078999622582775
+      },
+      {
+        "left": 0.3879720833749836,
+        "right": 0.6512627852319677,
+        "bottom": 0.11749502810781093,
+        "top": 0.9078999622582776
+      },
+      {
+        "left": 0.728933542279778,
+        "right": 0.9922242441367619,
+        "bottom": 0.11749502810781104,
+        "top": 0.9078999622582775
+      }
+    ],
+    "adjacent_title_overlaps": [
+      false,
+      false
+    ],
+    "panel_label_title_overlaps": [
+      false,
+      false,
+      false
+    ],
+    "no_title_or_panel_label_overlap": true
+  },
+  "outputs": [
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.png",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.svg",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.pdf",
+    "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\26-7-23-python-KDtree\\26-6-5\\originalstyle_requested_layout_redblue\\figures_tnr_24pt_reference_spacing\\forward_gradient_yspan_aligned_tnr_24pt_reference_spacing.tiff"
+  ]
+}

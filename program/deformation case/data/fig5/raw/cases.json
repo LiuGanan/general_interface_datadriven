@@ -1,0 +1,46 @@
+{
+  "reference_history": "reference/golden/reverse/finite_thickness_history.csv",
+  "coordinate_track": "raw",
+  "numerical_regression_allowed": true,
+  "cases": [
+    {
+      "alpha": 0.2,
+      "tag": "reverse_fixed_a02",
+      "config": "configs/reverse_alpha02.json",
+      "interface": "data/fig5/raw/cases/reverse_fixed_a02.csv",
+      "convergence": "data/fig5/convergence/reverse_fixed_a02.csv",
+      "run_interface": "outputs/runs/reverse_fixed_a02/final_interface_raw.csv",
+      "run_convergence": "outputs/runs/reverse_fixed_a02/convergence_raw.csv",
+      "all_steps_converged": false,
+      "final_step_converged": true,
+      "converged_step_count": 6,
+      "step_count": 12
+    },
+    {
+      "alpha": 0.5,
+      "tag": "revopen_a05_k82_n96_r3",
+      "config": "configs/reverse_alpha05.json",
+      "interface": "data/fig5/raw/cases/revopen_a05_k82_n96_r3.csv",
+      "convergence": "data/fig5/convergence/reverse_alpha05.csv",
+      "run_interface": "outputs/runs/revopen_a05_k82_n96_r3/final_interface_raw.csv",
+      "run_convergence": "outputs/runs/revopen_a05_k82_n96_r3/convergence_raw.csv",
+      "all_steps_converged": true,
+      "final_step_converged": true,
+      "converged_step_count": 4,
+      "step_count": 4
+    },
+    {
+      "alpha": 0.8,
+      "tag": "revopen_a08_k79_n51_r6",
+      "config": "configs/reverse_alpha08.json",
+      "interface": "data/fig5/raw/cases/revopen_a08_k79_n51_r6.csv",
+      "convergence": "data/fig5/convergence/reverse_alpha08.csv",
+      "run_interface": "outputs/runs/revopen_a08_k79_n51_r6/final_interface_raw.csv",
+      "run_convergence": "outputs/runs/revopen_a08_k79_n51_r6/convergence_raw.csv",
+      "all_steps_converged": true,
+      "final_step_converged": true,
+      "converged_step_count": 4,
+      "step_count": 4
+    }
+  ]
+}

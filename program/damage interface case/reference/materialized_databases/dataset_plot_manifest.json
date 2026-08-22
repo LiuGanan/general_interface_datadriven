@@ -1,0 +1,763 @@
+{
+  "program": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\tools\\plot_dataset_cmame_general.py",
+  "style_module": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\tools\\cmame_matplotlib_style.py",
+  "output_directory": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame",
+  "scientific_integrity": [
+    "High-dimensional data are shown only after explicit user-configured slicing filters.",
+    "Piecewise-linear display interpolation changes only rendering density; source databases are unchanged.",
+    "Duplicate (x,y) records must agree within the configured tolerance; conflicting branches raise an error by default.",
+    "No cubic or radial-basis smoothing and no extrapolation are used."
+  ],
+  "software": {
+    "python": "3.13.7",
+    "numpy": "2.3.3",
+    "scipy": "1.16.2",
+    "matplotlib": "3.10.7"
+  },
+  "font": {
+    "family": "Times New Roman",
+    "base_size_pt": 12.0
+  },
+  "datasets": {
+    "bulk": {
+      "path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\materialized_plot_data\\bulk_zero_shear_slice.npz",
+      "array_key": "states",
+      "shape": [
+        961,
+        8
+      ],
+      "dtype": "float64",
+      "columns_zero_based": {
+        "0": "F11",
+        "1": "F12",
+        "2": "F21",
+        "3": "F22",
+        "4": "P11",
+        "5": "P12",
+        "6": "P21",
+        "7": "P22"
+      },
+      "sha256": "4aa9cd9a98b4432db8180060032cc2d2422b92761d329b707258ae29ba9758f2"
+    },
+    "cohesive": {
+      "path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\materialized_plot_data\\cohesive_mode_I_window.npz",
+      "array_key": "rows",
+      "shape": [
+        31886,
+        7
+      ],
+      "dtype": "float64",
+      "columns_zero_based": {
+        "0": "old_damage_index",
+        "1": "old_damage",
+        "2": "delta_t",
+        "3": "delta_n",
+        "4": "traction_t",
+        "5": "traction_n",
+        "6": "damage"
+      },
+      "sha256": "030599a812f65dd3f3beb06864ced558259e496a9688992dcf210575e8128d3d"
+    },
+    "membrane": {
+      "path": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\materialized_plot_data\\membrane_full_database.npz",
+      "array_key": "states",
+      "shape": [
+        6561,
+        4
+      ],
+      "dtype": "float64",
+      "columns_zero_based": {
+        "0": "F11m",
+        "1": "F21m",
+        "2": "P11m",
+        "3": "P21m"
+      },
+      "sha256": "5b27b7f3afce60f2e3228fc2ae8fc6607f2cd07b71a079a7a8f8f735eb34762d"
+    }
+  },
+  "figures": [
+    {
+      "name": "s_interface_overview",
+      "output_stem": "s_interface_bulk_membrane_cohesive_databases_cmame",
+      "panels": [
+        {
+          "panel_label": "a",
+          "kind": "surface3d",
+          "dataset": "bulk",
+          "source_shape": [
+            961,
+            8
+          ],
+          "column_mapping_zero_based": {
+            "x": 0,
+            "y": 3,
+            "z": 4
+          },
+          "column_mapping_names": {
+            "x": "F11",
+            "y": "F22",
+            "z": "P11"
+          },
+          "filters": [
+            {
+              "column": "F12",
+              "column_index_zero_based": 1,
+              "rule": {
+                "column": "F12",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 961
+            },
+            {
+              "column": "F21",
+              "column_index_zero_based": 2,
+              "rule": {
+                "column": "F21",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 961
+            },
+            {
+              "column": "F11",
+              "column_index_zero_based": 0,
+              "rule": {
+                "column": "F11",
+                "op": "between",
+                "min": 0.599,
+                "max": 1.601
+              },
+              "remaining_rows": 496
+            },
+            {
+              "column": "F22",
+              "column_index_zero_based": 3,
+              "rule": {
+                "column": "F22",
+                "op": "between",
+                "min": 0.599,
+                "max": 1.601
+              },
+              "remaining_rows": 256
+            }
+          ],
+          "filtered_rows": 256,
+          "rows_before_coordinate_deduplication": 256,
+          "unique_coordinate_nodes": 256,
+          "duplicate_coordinate_groups": 0,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-10,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": true,
+            "max_source_node_reconstruction_error_z": 0.0,
+            "max_source_node_reconstruction_error_color": 0.0,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.60007,
+              1.60002
+            ],
+            "y": [
+              0.60007,
+              1.60002
+            ],
+            "z": [
+              -1.865970262309089,
+              0.8688485382780367
+            ],
+            "color": [
+              -1.865970262309089,
+              0.8688485382780367
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame_panel_a_selected_nodes.csv"
+        },
+        {
+          "panel_label": "b",
+          "kind": "surface3d",
+          "dataset": "membrane",
+          "source_shape": [
+            6561,
+            4
+          ],
+          "column_mapping_zero_based": {
+            "x": 0,
+            "y": 1,
+            "z": 2
+          },
+          "column_mapping_names": {
+            "x": "F11m",
+            "y": "F21m",
+            "z": "P11m"
+          },
+          "filters": [
+            {
+              "column": "F11m",
+              "column_index_zero_based": 0,
+              "rule": {
+                "column": "F11m",
+                "op": "between",
+                "min": 0.35,
+                "max": 1.65
+              },
+              "remaining_rows": 2187
+            },
+            {
+              "column": "F21m",
+              "column_index_zero_based": 1,
+              "rule": {
+                "column": "F21m",
+                "op": "between",
+                "min": -1.25,
+                "max": 1.25
+              },
+              "remaining_rows": 945
+            }
+          ],
+          "filtered_rows": 945,
+          "rows_before_coordinate_deduplication": 945,
+          "unique_coordinate_nodes": 945,
+          "duplicate_coordinate_groups": 0,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-10,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": true,
+            "max_source_node_reconstruction_error_z": 0.0,
+            "max_source_node_reconstruction_error_color": 0.0,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.38808999999999994,
+              1.6490574999999998
+            ],
+            "y": [
+              -1.224,
+              1.2240000000000002
+            ],
+            "z": [
+              -2.2488470786330073,
+              0.6461999225803634
+            ],
+            "color": [
+              -2.2488470786330073,
+              0.6461999225803634
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame_panel_b_selected_nodes.csv"
+        },
+        {
+          "panel_label": "c",
+          "kind": "surface3d",
+          "dataset": "cohesive",
+          "source_shape": [
+            31886,
+            7
+          ],
+          "column_mapping_zero_based": {
+            "x": 3,
+            "y": 1,
+            "z": 5
+          },
+          "column_mapping_names": {
+            "x": "delta_n",
+            "y": "old_damage",
+            "z": "traction_n"
+          },
+          "filters": [
+            {
+              "column": "delta_t",
+              "column_index_zero_based": 2,
+              "rule": {
+                "column": "delta_t",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 31886
+            },
+            {
+              "column": "delta_n",
+              "column_index_zero_based": 3,
+              "rule": {
+                "column": "delta_n",
+                "op": "between",
+                "min": 0.0,
+                "max": 0.08,
+                "atol": 1e-14
+              },
+              "remaining_rows": 31886
+            }
+          ],
+          "filtered_rows": 31886,
+          "rows_before_coordinate_deduplication": 31886,
+          "unique_coordinate_nodes": 31578,
+          "duplicate_coordinate_groups": 308,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-09,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": false,
+            "max_source_node_reconstruction_error_z": 4.440892098500626e-16,
+            "max_source_node_reconstruction_error_color": 4.440892098500626e-16,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.0,
+              0.08
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              2.985267465849445
+            ],
+            "color": [
+              0.0,
+              2.985267465849445
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame_panel_c_selected_nodes.csv"
+        }
+      ],
+      "files": {
+        "svg": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame.svg",
+        "pdf": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame.pdf",
+        "png": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame.png",
+        "tiff": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_membrane_cohesive_databases_cmame.tiff"
+      }
+    },
+    {
+      "name": "s_interface_bulk",
+      "output_stem": "s_interface_bulk_database_cmame",
+      "panels": [
+        {
+          "panel_label": "a",
+          "kind": "surface3d",
+          "dataset": "bulk",
+          "source_shape": [
+            961,
+            8
+          ],
+          "column_mapping_zero_based": {
+            "x": 0,
+            "y": 3,
+            "z": 4
+          },
+          "column_mapping_names": {
+            "x": "F11",
+            "y": "F22",
+            "z": "P11"
+          },
+          "filters": [
+            {
+              "column": "F12",
+              "column_index_zero_based": 1,
+              "rule": {
+                "column": "F12",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 961
+            },
+            {
+              "column": "F21",
+              "column_index_zero_based": 2,
+              "rule": {
+                "column": "F21",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 961
+            },
+            {
+              "column": "F11",
+              "column_index_zero_based": 0,
+              "rule": {
+                "column": "F11",
+                "op": "between",
+                "min": 0.599,
+                "max": 1.601
+              },
+              "remaining_rows": 496
+            },
+            {
+              "column": "F22",
+              "column_index_zero_based": 3,
+              "rule": {
+                "column": "F22",
+                "op": "between",
+                "min": 0.599,
+                "max": 1.601
+              },
+              "remaining_rows": 256
+            }
+          ],
+          "filtered_rows": 256,
+          "rows_before_coordinate_deduplication": 256,
+          "unique_coordinate_nodes": 256,
+          "duplicate_coordinate_groups": 0,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-10,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": true,
+            "max_source_node_reconstruction_error_z": 0.0,
+            "max_source_node_reconstruction_error_color": 0.0,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.60007,
+              1.60002
+            ],
+            "y": [
+              0.60007,
+              1.60002
+            ],
+            "z": [
+              -1.865970262309089,
+              0.8688485382780367
+            ],
+            "color": [
+              -1.865970262309089,
+              0.8688485382780367
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_database_cmame_panel_a_selected_nodes.csv"
+        }
+      ],
+      "files": {
+        "svg": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_database_cmame.svg",
+        "pdf": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_database_cmame.pdf",
+        "png": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_database_cmame.png",
+        "tiff": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_bulk_database_cmame.tiff"
+      }
+    },
+    {
+      "name": "s_interface_membrane",
+      "output_stem": "s_interface_membrane_database_cmame",
+      "panels": [
+        {
+          "panel_label": "a",
+          "kind": "surface3d",
+          "dataset": "membrane",
+          "source_shape": [
+            6561,
+            4
+          ],
+          "column_mapping_zero_based": {
+            "x": 0,
+            "y": 1,
+            "z": 2
+          },
+          "column_mapping_names": {
+            "x": "F11m",
+            "y": "F21m",
+            "z": "P11m"
+          },
+          "filters": [
+            {
+              "column": "F11m",
+              "column_index_zero_based": 0,
+              "rule": {
+                "column": "F11m",
+                "op": "between",
+                "min": 0.35,
+                "max": 1.65
+              },
+              "remaining_rows": 2187
+            },
+            {
+              "column": "F21m",
+              "column_index_zero_based": 1,
+              "rule": {
+                "column": "F21m",
+                "op": "between",
+                "min": -1.25,
+                "max": 1.25
+              },
+              "remaining_rows": 945
+            }
+          ],
+          "filtered_rows": 945,
+          "rows_before_coordinate_deduplication": 945,
+          "unique_coordinate_nodes": 945,
+          "duplicate_coordinate_groups": 0,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-10,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": true,
+            "max_source_node_reconstruction_error_z": 0.0,
+            "max_source_node_reconstruction_error_color": 0.0,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.38808999999999994,
+              1.6490574999999998
+            ],
+            "y": [
+              -1.224,
+              1.2240000000000002
+            ],
+            "z": [
+              -2.2488470786330073,
+              0.6461999225803634
+            ],
+            "color": [
+              -2.2488470786330073,
+              0.6461999225803634
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_membrane_database_cmame_panel_a_selected_nodes.csv"
+        }
+      ],
+      "files": {
+        "svg": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_membrane_database_cmame.svg",
+        "pdf": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_membrane_database_cmame.pdf",
+        "png": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_membrane_database_cmame.png",
+        "tiff": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_membrane_database_cmame.tiff"
+      }
+    },
+    {
+      "name": "s_interface_cohesive",
+      "output_stem": "s_interface_cohesive_database_cmame",
+      "panels": [
+        {
+          "panel_label": "a",
+          "kind": "surface3d",
+          "dataset": "cohesive",
+          "source_shape": [
+            31886,
+            7
+          ],
+          "column_mapping_zero_based": {
+            "x": 3,
+            "y": 1,
+            "z": 5
+          },
+          "column_mapping_names": {
+            "x": "delta_n",
+            "y": "old_damage",
+            "z": "traction_n"
+          },
+          "filters": [
+            {
+              "column": "delta_t",
+              "column_index_zero_based": 2,
+              "rule": {
+                "column": "delta_t",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 31886
+            },
+            {
+              "column": "delta_n",
+              "column_index_zero_based": 3,
+              "rule": {
+                "column": "delta_n",
+                "op": "between",
+                "min": 0.0,
+                "max": 0.08,
+                "atol": 1e-14
+              },
+              "remaining_rows": 31886
+            }
+          ],
+          "filtered_rows": 31886,
+          "rows_before_coordinate_deduplication": 31886,
+          "unique_coordinate_nodes": 31578,
+          "duplicate_coordinate_groups": 308,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-09,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": false,
+            "max_source_node_reconstruction_error_z": 4.440892098500626e-16,
+            "max_source_node_reconstruction_error_color": 4.440892098500626e-16,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.0,
+              0.08
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              2.985267465849445
+            ],
+            "color": [
+              0.0,
+              2.985267465849445
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_cohesive_database_cmame_panel_a_selected_nodes.csv"
+        },
+        {
+          "panel_label": "b",
+          "kind": "surface3d",
+          "dataset": "cohesive",
+          "source_shape": [
+            31886,
+            7
+          ],
+          "column_mapping_zero_based": {
+            "x": 3,
+            "y": 1,
+            "z": 6
+          },
+          "column_mapping_names": {
+            "x": "delta_n",
+            "y": "old_damage",
+            "z": "damage"
+          },
+          "filters": [
+            {
+              "column": "delta_t",
+              "column_index_zero_based": 2,
+              "rule": {
+                "column": "delta_t",
+                "op": "isclose",
+                "value": 0.0,
+                "atol": 1e-14
+              },
+              "remaining_rows": 31886
+            },
+            {
+              "column": "delta_n",
+              "column_index_zero_based": 3,
+              "rule": {
+                "column": "delta_n",
+                "op": "between",
+                "min": 0.0,
+                "max": 0.08,
+                "atol": 1e-14
+              },
+              "remaining_rows": 31886
+            }
+          ],
+          "filtered_rows": 31886,
+          "rows_before_coordinate_deduplication": 31886,
+          "unique_coordinate_nodes": 31578,
+          "duplicate_coordinate_groups": 308,
+          "duplicate_policy": "require_equal",
+          "duplicate_value_tolerance": 1e-09,
+          "display_interpolation": {
+            "enabled": true,
+            "mode": "piecewise-linear display interpolation",
+            "method": "linear",
+            "resolution": [
+              151,
+              151
+            ],
+            "source_is_complete_rectangular_grid": false,
+            "max_source_node_reconstruction_error_z": 1.3877787807814457e-17,
+            "max_source_node_reconstruction_error_color": 1.3877787807814457e-17,
+            "finite_display_fraction": 1.0,
+            "no_extrapolation": true,
+            "source_database_modified": false
+          },
+          "surface_rasterized_in_vector_exports": true,
+          "source_node_ranges_after_transform": {
+            "x": [
+              0.0,
+              0.08
+            ],
+            "y": [
+              0.0,
+              1.0
+            ],
+            "z": [
+              0.0,
+              1.0
+            ],
+            "color": [
+              0.0,
+              1.0
+            ]
+          },
+          "selected_node_table": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_cohesive_database_cmame_panel_b_selected_nodes.csv"
+        }
+      ],
+      "files": {
+        "svg": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_cohesive_database_cmame.svg",
+        "pdf": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_cohesive_database_cmame.pdf",
+        "png": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_cohesive_database_cmame.png",
+        "tiff": "D:\\HNU2025-2027\\datadriven\\Data_Driven_mainfold_matlab\\MEDD_interface\\26-7-10-python-KDtree\\VScoh\\result_compare\\figures\\s_interface_y156_material_databases_cmame\\s_interface_cohesive_database_cmame.tiff"
+      }
+    }
+  ]
+}
